@@ -2979,7 +2979,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Unicrimp</g:brand>
-<g:identifier_exists>no</g:identifier_exists>
+<g:gtin>5055287044624</g:gtin>
 </item>
 <item>
 <g:id>CSS5A</g:id>
@@ -5905,7 +5905,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/hager-ncn110a-mcb-1p-10ka-c-10a-1m</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGNC110.webp</g:image_link>
 <g:price>8.65 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Hager</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
@@ -5953,7 +5953,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/hager-ncn316a-mcb-3p-10ka-15ka-c-16a-3m</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGNC316.webp</g:image_link>
 <g:price>35.53 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Hager</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
@@ -5977,7 +5977,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/hager-ncn332a-mcb-3p-10ka-15ka-c-32a-3m</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGNC332.jpg</g:image_link>
 <g:price>35.87 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Hager</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
@@ -11083,6 +11083,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Unicrimp</g:brand>
+<g:gtin>5056290003899</g:gtin>
 <g:mpn>QMC6GY</g:mpn>
 </item>
 <item>
@@ -11095,6 +11096,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Unicrimp</g:brand>
+<g:gtin>5056290001321</g:gtin>
 <g:mpn>QP2242R2</g:mpn>
 </item>
 <item>
@@ -11131,6 +11133,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Unicrimp</g:brand>
+<g:gtin>5056290001383</g:gtin>
 <g:mpn>QP5242T2</g:mpn>
 </item>
 <item>
@@ -11143,6 +11146,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Unicrimp</g:brand>
+<g:gtin>5056290001406</g:gtin>
 <g:mpn>QP6242P2</g:mpn>
 </item>
 <item>
@@ -11155,6 +11159,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Unicrimp</g:brand>
+<g:gtin>5056290001420</g:gtin>
 <g:mpn>QP8242B2</g:mpn>
 </item>
 <item>
@@ -11718,7 +11723,7 @@
 <item>
 <g:id>WANEL600W</g:id>
 <g:title>Warner Howard EL600W 600W Low Energy Hand Dryer White (091183PR)</g:title>
-<g:description>The Warner Howard EL600W is an ultra low energy hand dryer rated at just 600W. It's slimline, light enough at 2.3kg for partition walls, and blows cool air, which suits warmer washrooms. Key features Ultra low energy 600W rating 0.7W standby power 40,000 rpm motor Dry time of 16.5 seconds Touchable parts coated with an antimicrobial additive Durable ABS plastic in white IP22 rated Good to know Electrical rating 0.6kW, 2.2A, 230V, 50Hz. Dimensions 221 x 268 x 149mm (W x H x D). Weight 2.3kg. Manufacturer code 091183. FAQs How much power does it use? 600W running, 0.7W on standby. How fast does it dry? 16.5 seconds. Can it go on a partition wall? Yes, it weighs just 2.3kg. What is the IP rating? IP22. How big is it? 221 x 268 x 149mm (W x H x D). Downloads Datasheet (PDF)</g:description>
+<g:description>The Warner Howard EL600W is an ultra low energy hand dryer rated at just 600W. It's slimline, light enough at 2.3kg for partition walls, and blows cool air, which suits warmer washrooms. Key features Ultra low energy 600W rating 0.7W standby power 40,000 rpm motor Dry time of 16.5 seconds Touchable parts coated with an antimicrobial additive Durable ABS plastic in white IP22 rated Good to know Electrical rating 0.6kW, 2.2A, 230V, 50Hz. Dimensions 221 x 268 x 149mm (W x H x D). Weight 2.3kg. Manufacturer code 091183. FAQs How much power does it use? 600W running, 0.7W on standby. How fast does it dry? 16.5 seconds. Can it go on a partition wall? Yes, it weighs just 2.3kg. What is the IP rating? IP22. How big is it? 221 x 268 x 149mm (W x H x D). What is the warranty? 2 year replacement warranty. Downloads Datasheet (PDF)</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/warner-howard-el600w-600w-low-energy-hand-dryer-white-091183pr</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/el-eco-2.png</g:image_link>
 <g:price>97.30 GBP</g:price>
