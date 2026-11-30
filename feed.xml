@@ -795,7 +795,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/all-led-lennox-2-emergency-pack-ab-empack</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/ab-empack-1.jpg</g:image_link>
 <g:price>20.27 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>All LED</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
@@ -831,7 +831,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/all-led-lennox-2-microwave-sensor-ab-msc</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/ab-msc-1.jpg</g:image_link>
 <g:price>11.50 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>All LED</g:brand>
 <g:gtin>5056599302778</g:gtin>
@@ -2571,7 +2571,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/click-13a-unswitched-fuse-spur-white-cma650</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/CLKCMA650.jpg</g:image_link>
 <g:price>2.40 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Click</g:brand>
 <g:gtin>5055112822175</g:gtin>
@@ -5220,7 +5220,7 @@
 <g:description>The Gewiss 44204 is a 100 x 100 x 50mm grey IP56 enclosure with a plain screwed lid, for junctions and small control gear. Key features 100 x 100 x 50mm Grey IP56 Plain screwed lid Surface mounting Good to know Sealable lid. Downloads General specification (PDF) Specifications Depth 50 mm Width 100 mm Length 100 mm Colour Grey c/w Door/Lid Y Mounting Surface Ingress Protection IP56 Description c/w (4) Stainless Steel Plain Screwed Lid Type Wall</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/gewiss-gw44204-100mm-x-100mm-x-50mm-ip56-enclosure</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/GW44204.jpg</g:image_link>
-<g:price>2.33 GBP</g:price>
+<g:price>2.27 GBP</g:price>
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Gewiss</g:brand>
@@ -5361,7 +5361,7 @@
 <g:description>The Gewiss GW70438P is a 63A 4 pole rotary isolator in an enclosed, lockable box from the 70 RT HP range, for isolating motors, plant and equipment in commercial and industrial settings. Key features 63A, 4 pole Enclosed, surface mounting Lockable handle Insulating enclosure IP66/IP67/IP69 415V Good to know Designed to cut wiring time and give robust, safe isolation in demanding conditions. Downloads General specification (PDF) Specifications CE Approved Y Voltage Rating 415 V Rated Current 63 A Depth 95 mm Width 200 mm Length 156 mm Colour Yellow Material Plastic c/w Fuses N Flexible N Enclosed Y Lockable? Y Switched Y Ingress Protection IP66/IP67/IP69 Mounting Type Surface Number of Poles 4P Type Rotary Product Isolator</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/gewiss-gw70438p-63a-4-pole-rotary-isolator</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/GW70438.webp</g:image_link>
-<g:price>32.04 GBP</g:price>
+<g:price>30.41 GBP</g:price>
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Gewiss</g:brand>
@@ -5411,7 +5411,7 @@
 <g:description>The Hager ADB410U is a 10A, B curve, 30mA Type A RCBO in a single module width. It combines overload, short-circuit and earth leakage protection for one circuit, so a fault trips only that circuit. B curve suits general domestic and commercial circuits such as sockets and lighting. Key features 10A rated, B curve 30mA Type A residual current protection 10kA breaking capacity 1 module wide (17.8mm), single pole DIN rail mounting Good to know Rated voltage 230-240V, 50-60Hz. Breaking capacity to IEC 60898-1. Terminals take up to 16mm² flexible or 25mm² rigid conductors (bottom). IP20. Operating temperature -25 to 40°C. Downloads Datasheet (PDF)</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-adb410u-rcbo-1m-1p-10ka-b-10a-30ma-type</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGADB410U.jpg</g:image_link>
-<g:price>35.54 GBP</g:price>
+<g:price>34.48 GBP</g:price>
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Hager</g:brand>
@@ -7340,7 +7340,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/kosnic-swir-gu10-s-swimley-twin-7w-gu10-up-down-wall-light-sensor</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/KOSSWIR_GU10_S.jpg</g:image_link>
 <g:price>21.31 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Kosnic</g:brand>
 <g:gtin>5060063429762</g:gtin>
@@ -9707,7 +9707,7 @@
 <g:description>The Marshall Tufflex TIB4 is a white internal bend for 38 x 25mm MMT4 mini trunking. It takes the run round an internal (inward) corner for a neat finish. Key features Fits 38 x 25mm mini trunking Internal bend, 90° White PVC IP4X, IK06 Good to know Matches Marshall Tufflex PVC trunking and fittings. Downloads Datasheet (PDF) Specifications UKCA Approved N CE Approved N Maximum Operating Temperature 60 Degrees C Minimum Operating Temperature -5 Degrees C Angle 90 Degree Depth 25 mm Nominal Width 38 mm Colour White Material PVC Impact Strength IK06 Ingress Protection IP4X Number of Compartments 1 Mounting Surface Coupler Included N Bend Type Square Qualifier Mini Type Internal Product Bend</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/marshall-tufflex-tib4-38mm-x-25mm-mini-trunking-internal-bend-white</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/MTTIB4.jpg</g:image_link>
-<g:price>1.54 GBP</g:price>
+<g:price>0.92 GBP</g:price>
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Marshall Tufflex</g:brand>
@@ -10964,7 +10964,7 @@
 <g:description>The Timeguard SLFM360N is a flush ceiling mounted PIR presence detector with a slim sensor head and 360° detection, for automatic lighting control. Key features 360° detection Flush mount, 75mm cut-out Adjustable time and lux Manual override (pulse) IP44 (internal use only) Good to know 3 year guarantee. Downloads Datasheet (PDF)</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/timeguard-slfm360n-pir-presence-detector-flush-mount</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/TIMSLFM360N.jpg</g:image_link>
-<g:price>17.66 GBP</g:price>
+<g:price>17.11 GBP</g:price>
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Timeguard</g:brand>
@@ -11625,7 +11625,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/vent-axia-561704-worm-drive-clip-110mm-metal</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/VEN561704BDW.webp</g:image_link>
 <g:price>5.28 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Vent-Axia</g:brand>
 <g:gtin>5015135011604</g:gtin>
@@ -11637,7 +11637,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/vent-axia-561707-worm-drive-clip-180mm-metal</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/VEN561707.jpg</g:image_link>
 <g:price>7.10 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Vent-Axia</g:brand>
 <g:gtin>5015135623555</g:gtin>
@@ -12162,7 +12162,7 @@
 <g:description>The Wylex NHXLB32 is a 32A, B curve, single pole MCB with a 6kA rating, for Wylex NH consumer units. Key features 32A, B curve Single pole, 1 module 6kA breaking capacity Takes 0.75 to 25mm² cable Good to know Rated 230V. DIN rail mounting. Downloads Technical data sheet (PDF) Specifications UKCA Approved Y CE Approved Y Frequency 50 Hz Voltage 230 V Current Rating 32 A Operating Temperature Range -5~40 Degrees C Depth 73 mm Cable Capacity .75~25 mm2 Short Circuit Rating 6 kA Trip Type Type B Ingress Protection IP20 Mounting DIN Rail Voltage Type AC Number of Modules 1 Pole Configuration Single Pole (1P) Product MCB</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/wylex-nhxlb32-32a-mcb-type-b</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WYLNHXLB32.webp</g:image_link>
-<g:price>2.74 GBP</g:price>
+<g:price>2.64 GBP</g:price>
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Wylex</g:brand>
