@@ -69,8 +69,8 @@ ALLAB/MSC,11.50,InStock,All LED,ALL LED AB/MSC Q-Nex 2-in-1 Microwave and Corrid
 ALLABAR/EM/ST,28.43,InStock,All LED,ALL LED ABAR/EM/ST Q-Nex 3 Hour Self Test Emergency Pack for Barracuda Battens
 ALLABAR/XT4FT/CCT,27.55,InStock,All LED,ALL LED ABAR/XT4FT/CCT Barracuda Extreme 4ft LED Batten 33W IP66 IK10 CCT Selectable
 ALLACL240SN/CCT,9.29,InStock,All LED,ALL LED ACL240SN/CCT Swift CCT 2.3W 240V Under Cabinet Light Satin Nickel
-ALLACL240WH/CCT,9.29,InStock,All LED,ALL LED ACL240WH/CCT Swift CCT 2.3W 240V Under Cabinet Light Polar White
-ALLADIM/150W,9.84,InStock,All LED,ALL LED ADIM150 150W Universal 2 Way LED Dimmer Module
+ALLACL240WH/CCT,9.29,OutOfStock,All LED,ALL LED ACL240WH/CCT Swift CCT 2.3W 240V Under Cabinet Light Polar White
+ALLADIM/150W,9.84,InStock,All LED,ALL LED ADIM/150W (ADIM150) 150W Universal 2 Way LED Dimmer Module
 ALLADIM150/GRID/WH,24.59,InStock,All LED,ALL LED ADIM150/GRID/WH 150W Programmable 2 Way LED Grid Dimmer & Adaptor Plates
 ALLADRCV24100,22.21,InStock,All LED,ALL LED ADRCV24100 Drive24 100W 24V DC Constant Voltage LED Drivers
 ALLADRCV2415,6.18,InStock,All LED,ALL LED ADRCV2415 Drive24 15W 24V DC Constant Voltage LED Drivers
@@ -288,7 +288,7 @@ DETG3404,1.15,InStock,Deta,Deta G3404 4 Gang Grid Frame
 DETG3502,2.38,InStock,Deta,Deta G3502 10A 2 Way Grid Switch
 DETG3513,5.95,InStock,Deta,Deta G3513 20A Intermediate Grid Switch
 DETG3514,3.52,InStock,Deta,Deta G3514 20A DP Grid Switch
-DETG3544,1.02,InStock,Deta,Deta G3544 Blank Module Grid Switch
+DETG3544,1.02,OutOfStock,Deta,Deta G3544 Blank Module Grid Switch
 DETG3551,3.07,OutOfStock,Deta,Deta G3551 20A DP Oven Grid Switch
 DETG3552,3.07,InStock,Deta,Deta G3552 20A DP Hob Grid Switch
 DETG3553,3.07,InStock,Deta,Deta G3553 20A DP Extract Fan Grid Switch
@@ -392,7 +392,7 @@ FLXFTS04B,4.42,InStock,Flex7,Flex 7 FTS04/B 4 Pole Black Socket Outlet 2x4.0mm
 FLXFTS04R,4.42,InStock,Flex7,Flex 7 FTS04/R 4 Pole Red Socket Outlet 2x4.0mm
 FLXFTS04W,4.42,InStock,Flex7,Flex 7 FTS04/W 4 Pole White Socket Outlet 2x4.0mm
 FLXFTS07R,10.86,InStock,Flex7,Flex 7 FTS07/R 7 Pole Red Socket Outlet 2x4.0mm
-FLXFTS07W,10.86,InStock,Flex7,Flex 7 FTS07/W 7 Pole White Socket Outlet 2x4.0mm
+FLXFTS07W,6.52,InStock,Flex7,Flex 7 FTS07/W 7 Pole White Socket Outlet 2x4.0mm
 FURPT205,21.38,InStock,Furse,Furse PT205 Lightweight Earth Inspection Pit with Grey Polymer Lid L:300mmxW:300mmxD:158mm Weight 1.8KG
 GBT80C,23.83,InStock,Greenbrook,Greenbrook GBT80C Din Rail Digital Timer 7 Day
 GKN8X.75CS,2.64,InStock,Deligo,Deligo 8 x 3/4in Pozi Countersunk Twinthread Woodscrews BZP (Box of 200)
@@ -425,7 +425,7 @@ GW66015,32.64,InStock,Gewiss,Gewiss GW66015 32A 2P+E 230V Interlock Switched Soc
 GW66020,39.08,InStock,Gewiss,Gewiss GW66020 32A 3P+N+E 400V Interlock Switched Socket
 GW70433,17.42,InStock,Gewiss,Gewiss GW70433P 16A 4 Pole Rotary Isolator
 GW70436,19.48,InStock,Gewiss,Gewiss GW70436P 32A 4 Pole Rotary Isolator
-GW70438,30.41,InStock,Gewiss,Gewiss GW70438P 63A 4 Pole Rotary Isolator
+GW70438,29.33,InStock,Gewiss,Gewiss GW70438P 63A 4 Pole Rotary Isolator
 GW70443P,24.17,InStock,Gewiss,Gewiss GW70443P 40A 4 Pole Rotary Isolator
 GW70488P,16.46,InStock,Gewiss,Gewiss GW70488P 25A 4 Pole Rotary Isolator
 HAGADB406U,35.54,InStock,Hager,Hager ADB406U RCBO 1M 1P 10kA B-6A 30mA Type A
@@ -541,7 +541,7 @@ KOSA5.9/BC27,0.96,InStock,Kosnic,Kosnic A5.9-BC27 LED GLS B22 5.9w 2700k
 KOSA5.9/ES27,0.96,InStock,Kosnic,Kosnic A5.9-ES27 LED GLS E27 5.9w 2700k
 KOSALD4AG25/SCT,21.80,InStock,Kosnic,"Kosnic Alden 4 LED Anti-Glare Panel 600x600, Multi-Lumen, CCT, IP44"
 KOSALT50/SCT/DS,65.24,InStock,Kosnic,Kosnic ALT50-SCT/DS Alto LED wall pack 50W IP65 CCT switchable dusk to dawn
-KOSATRC/GU10BLK,16.81,InStock,Kosnic,Kosnic ATRC/GU10 Atri Inground GU10 Uplight with Bezel
+KOSATRC/GU10BLK,16.81,InStock,Kosnic,Kosnic ATRC/GU10-BLK Atri Inground GU10 Uplight with Stainless Steel Bezel
 KOSBEM303/SST,47.58,InStock,Kosnic,Kosnic BEM303/SST Batten UEM Duo 3W Universal Manual & Self-Test Emergency Module White
 KOSDD212/2P-SCT,12.96,InStock,Kosnic,Kosnic DD212/2P-SCT LED DD 2 Mini 2pin 6/8/10/12W 2700/4000/6500K
 KOSDD212/4P-SCT,12.96,InStock,Kosnic,Kosnic DD212/4P-SCT LED DD 2 Mini 4pin 6/8/10/12W 2700/4000/6500K DD212/4P-SCT
@@ -595,7 +595,7 @@ KOSTARS/W/GRY,61.61,InStock,Kosnic,Kosnic TARS-W-GRY Tarkine Solar Wall Light Gr
 KOSUEM04/ST,36.04,InStock,Kosnic,Kosnic UEM04/ST 4W Universal Emergency Module Pro Self Test
 LEDR100LED01,27.95,InStock,Robus,Robus R100LED-01 10W LED Golf Bulkhead White 4000K
 LEDR150LED/01,32.47,InStock,Robus,Robus R150LED-01 15W LED Golf Bulkhead White 4000K
-LEDR8MLED/01,22.21,InStock,Robus,Robus R8MLED-01 LED Bulkhead 3hr 2.6w
+LEDR8MLED/01,20.23,InStock,Robus,Robus R8MLED-01 LED Bulkhead 3hr 2.6w
 LEDRHKM01540/01,57.74,InStock,Robus,Robus RHKM01540-01 Hawk LED 15W Bulkhead
 LIVWS18/32,3.16,InStock,Live Electrical,Live WS18/32 Live 32A Fuse Holder
 MAMB2412,20.16,InStock,Stephen P Wales,MAMB2412 Flame Retardant Meter Board 600mm X 300mm
