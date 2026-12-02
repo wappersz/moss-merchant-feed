@@ -16,7 +16,7 @@ import urllib.request
 BASE = "https://shop.mosselectrical.co.uk"
 IMAGE_PREFIX = "https://cdn.shopify.com/"
 UA = "Mozilla/5.0 (compatible; MossMerchantFeed/2.0)"
-RETRIES = 3
+RETRIES = 5
 
 # Barcodes (GTIN/EAN) by product code. MACE has no barcode field, so these come from
 # manufacturer data files. Never guessed: every row names its source.
@@ -86,10 +86,14 @@ def fetch(url, timeout=25):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read().decode("utf-8", errors="replace")
-        except Exception:
+        except Exception as e:
             if attempt == RETRIES - 1:
                 raise
-            time.sleep(1.5 * (attempt + 1))
+            # Shopify sometimes blocks a GitHub runner IP for a minute (403/429): back off properly
+            code = getattr(e, "code", None)
+            wait = 20 * (attempt + 1) if code in (403, 429) else 1.5 * (attempt + 1)
+            print(f"fetch retry {attempt + 1} after {type(e).__name__} {code or ''}: waiting {wait}s", file=sys.stderr)
+            time.sleep(wait)
 
 
 def clean(s):
