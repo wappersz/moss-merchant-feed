@@ -600,7 +600,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/aico-ei1000g-smartlink-homelink-gateway</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/AICEI1000G.webp</g:image_link>
 <g:price>220.24 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Aico</g:brand>
 <g:gtin>5099383010558</g:gtin>
@@ -613,7 +613,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/aico-ei1020-environmental-sensor</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/AICEI1020.webp</g:image_link>
 <g:price>116.68 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Aico</g:brand>
 <g:gtin>5099383010565</g:gtin>
@@ -626,7 +626,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/aico-ei1025-temperature-humidity-co2-environmental-sensor</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/AICEI1025.webp</g:image_link>
 <g:price>152.57 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Aico</g:brand>
 <g:gtin>5099383010572</g:gtin>
@@ -5726,7 +5726,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/hager-mtn106-6a-mcb-sp-6ka-b-6a-1m</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGMT106.webp</g:image_link>
 <g:price>2.65 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Hager</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
@@ -5918,7 +5918,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/hager-ncn116a-mcb-1p-10ka-15ka-c-16a-1m</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGNC116.webp</g:image_link>
 <g:price>8.65 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Hager</g:brand>
 <g:identifier_exists>no</g:identifier_exists>
@@ -11362,7 +11362,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/vent-axia-412262-lo-carbon-nbr-cool-unitary-fan-125mm</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/VEN412262.jpg</g:image_link>
 <g:price>128.52 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Vent-Axia</g:brand>
 <g:gtin>5015135122621</g:gtin>
