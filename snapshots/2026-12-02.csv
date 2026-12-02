@@ -62,7 +62,7 @@ AICEI3024,59.66,InStock,Aico,Aico Ei3024 230V Mains Optical and Heat Sensor Alar
 AICEI3028,73.58,InStock,Aico,Aico Ei3028 230V Mains Heat and Carbon Monoxide Sensor with Battery Back Up
 AICEI3030,82.13,InStock,Aico,"Aico Ei3030 230V Mains Heat, Optical & Carbon Monoxide Sensor Alarm with Battery Back Up"
 AICEI450,53.95,InStock,Aico,"Aico Ei450 RadioLINK Alarm Controller - Test, Locate & Silence Unit with 10-Year Battery"
-ALLAB/EMPACK,20.27,OutOfStock,All LED,ALL LED AB/EMPACK Q-Nex 3 Hour Emergency Pack for Lennox 2 Bulkhead
+ALLAB/EMPACK,20.27,InStock,All LED,ALL LED AB/EMPACK Q-Nex 3 Hour Emergency Pack for Lennox 2 Bulkhead
 ALLAB/LEN/BZ-BLK,3.54,InStock,All LED,ALL LED AB/LEN/BZ-BLK Lennox 2 Bulkhead Bezel Matt Black
 ALLAB/LEN/CCT,17.57,InStock,All LED,ALL LED AB/LEN/CCT Lennox 2 14W LED Bulkhead IP65 IK08 CCT Selectable White
 ALLAB/MSC,11.50,InStock,All LED,ALL LED AB/MSC Q-Nex 2-in-1 Microwave and Corridor Sensor Module for Lennox 2
@@ -523,7 +523,7 @@ HYFLEX10,1.06,InStock,Deligo,SPU10 PU Gloves Black Size 10
 HYFLEX9,1.06,InStock,Deligo,SPU9 PU Gloves Black Size 9
 KOMCT10-10,3.57,InStock,Termination Technology,CT10-10 10mm Copper Lug 10mm Hole
 KOMCT10-8,2.50,InStock,Termination Technology,CT10-8 10mm Copper Lug 8mm Hole
-KOMCT16-6,3.29,OutOfStock,Termination Technology,CT16-6 16mm Copper Lug 6mm Hole
+KOMCT16-6,3.29,InStock,Termination Technology,CT16-6 16mm Copper Lug 6mm Hole
 KOMCT16-8,3.57,InStock,Termination Technology,CT16-8 16mm Copper Lug 8mm Hole
 KOMIR6-6.5,9.40,InStock,Termination Technology,IR6-6.5 Yellow Ring Lug Terminal 6.5mm Hole (PK100)
 KOMIR6-8.5,9.40,InStock,Termination Technology,IR6-8.5 Yellow Ring Lug Terminal 8.5mm Hole (PK100)
@@ -633,7 +633,7 @@ MKK2766GRA,29.06,InStock,MK Electric,MK K2766GRA Logic Plus 13A 2 Gang Switched 
 MKK2946,18.24,InStock,MK Electric,MK K2946ALM Metalclad Plus 13A DP 2 Gang Socket
 MKK2977,11.56,InStock,MK Electric,MK K2977ALM Metalclad Plus 13A DP 1 Gang Socket
 MKK330,6.54,InStock,MK Electric,MK K330 Logic Plus 13A DP Switched Fused Spur with Flex Outlet White
-MKK330GRA,9.10,OutOfStock,MK Electric,MK K330GRA Logic Plus 13A DP Switched Fused Spur with Flex Outlet Graphite
+MKK330GRA,9.10,InStock,MK Electric,MK K330GRA Logic Plus 13A DP Switched Fused Spur with Flex Outlet Graphite
 MKK337,6.77,OutOfStock,MK Electric,MK K337 Logic Plus 13A DP Unswitched Fused Spur with Flex Outlet White
 MKK3390,2.51,OutOfStock,MK Electric,MK K3390ALM Metalclad Plus 1 Gang Blank Plate
 MKK3491,2.17,InStock,MK Electric,MK K3491 Grid Plus 1 Gang Grid Front Plate Metalclad
