@@ -156,10 +156,10 @@ CB1,6.89,InStock,Deligo,Deligo CB1 100A Single Pole Connector Block
 CB2,10.31,InStock,Deligo,Deligo CB2 100A Double Pole Connector Block
 CEDHC2D,17.80,InStock,CED,CED HC2D Convector Heater 2kW with Thermostat
 CHAIN,12.30,InStock,Deligo,Deligo CHAIN Jack Chain Galv 10mtrs
-CHD16-29HEX,4.52,InStock,Armeg,Armeg 9.5mm Hexagon Shank Drive Arbor
-CHD32-64HEX,13.44,InStock,Armeg,Armeg 13mm Hexagon Shank Drive Arbor
+CHD16-29HEX,3.94,InStock,Armeg,Armeg 9.5mm Hexagon Shank Drive Arbor
+CHD32-64HEX,11.71,InStock,Armeg,Armeg 13mm Hexagon Shank Drive Arbor
 CHOCBOX,1.09,InStock,Deligo,Deligo CHOC Connector Box 90x50x25mm
-CHPD,2.87,InStock,Armeg,Armeg CHPD Holesaw Pilot Drill
+CHPD,2.51,InStock,Armeg,Armeg CHPD Holesaw Pilot Drill
 CK430001,30.47,InStock,CK Tools,CK 430001 PVC Pipe Cutter 26mm
 CK431004,35.40,InStock,CK Tools,CK 431004 VDE Side Cutter 160mm
 CK431008,42.86,InStock,CK Tools,CK 431008 VDE Combicutter3 165mm
@@ -814,7 +814,7 @@ NVAMONV245W,9.52,InStock,National Ventilation,100mm White Cowled Wall Outlet MON
 NVAUMD100TX,91.54,InStock,Monsoon,UMD100TX Pro Inline Fan with Timer
 NVMONV363,8.71,InStock,National Ventilation,4 Inch Flexible PVC Duct 3m V363
 PCH020,6.00,InStock,Armeg,Armeg PCH020 20mm Premium Cobalt Holesaw
-PCH025,7.62,InStock,Armeg,Armeg PCH025 25mm Premium Cobalt Holesaw
+PCH025,6.97,InStock,Armeg,Armeg PCH025 25mm Premium Cobalt Holesaw
 PCH032,8.88,InStock,Armeg,Armeg PCH032 32mm Premium Cobalt Holesaw
 PCH040,10.45,InStock,Armeg,Armeg PCH040 40mm Premium Cobalt Holesaw
 PCH051,10.94,InStock,Armeg,Armeg PCH051 51mm Premium Cobalt Holesaw
@@ -823,8 +823,8 @@ PCH064,12.55,InStock,Armeg,Armeg PCH064 64mm Premium Cobalt Holesaw
 PCH070,12.88,InStock,Armeg,Armeg PCH070 70mm Premium Cobalt Holesaw
 PCH073,13.14,InStock,Armeg,Armeg PCH073 73mm Premium Cobalt Holesaw
 PCH076,13.39,InStock,Armeg,Armeg PCH076 76mm Premium Cobalt Holesaw
-PCH102,19.06,InStock,Armeg,Armeg PCH102 102mm Premium Cobalt Holesaw
-PCH127,36.64,InStock,Armeg,Armeg PCH127 127mm Premium Cobalt Holesaw
+PCH102,16.60,InStock,Armeg,Armeg PCH102 102mm Premium Cobalt Holesaw
+PCH127,31.93,InStock,Armeg,Armeg PCH127 127mm Premium Cobalt Holesaw
 PEVAPEX-7S,342.96,InStock,Project EV,Project EV APEX-7S 7.3kW Untethered EV Charger - Socket
 PEVAPEX-7S-T,466.86,InStock,Project EV,Project EV APEX-7S-T 7.3kW Tethered EV Charger
 PEVCURV-HP110M8,1146.10,InStock,Project EV,Project CÜRV CURV-HP110M8-G3 110ltr ASHP Hot Water Cylinder
