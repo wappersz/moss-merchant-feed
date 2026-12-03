@@ -92,7 +92,7 @@ ALLAFD600DBZ/BLK,1.28,InStock,All LED,ALL LED Spartan Pro Downlight Bezel - Blac
 ALLAFD600DBZ/PC,1.39,InStock,All LED,ALL LED Spartan Pro Downlight Bezel - Polished Chrome (AFD600DBZ)
 ALLAFD600DBZ/SN,1.39,InStock,All LED,ALL LED Spartan Pro Downlight Bezel - Satin Nickel (AFD600DBZ)
 ALLAFL/PIR/BK,7.46,InStock,All LED,ALL LED AFL/PIR/BK Carbon Black IP65 PIR Sensor With Q-Nex Plug & Play Technology
-ALLAFLD10BK/CCT,9.70,OutOfStock,All LED,ALL LED AFLD10BK/CCT Osprey 10W Carbon Black IP65 CCT Selectable Flood Light With Q-Nex Plug And Play Technology
+ALLAFLD10BK/CCT,9.70,InStock,All LED,ALL LED AFLD10BK/CCT Osprey 10W Carbon Black IP65 CCT Selectable Flood Light With Q-Nex Plug And Play Technology
 ALLAFLD20BK/CCT,16.49,InStock,All LED,ALL LED AFLD20BK/CCT Osprey 20W Carbon Black IP65 CCT Selectable Flood Light With Q-Nex Plug And Play Technology
 ALLAFLD30BK/CCT,19.46,InStock,All LED,ALL LED AFLD30BK/CCT Osprey 30W Carbon Black IP65 CCT Selectable Flood Light With Q-Nex Plug And Play Technology
 ALLAFLD50BK/CCT,25.31,OutOfStock,All LED,ALL LED AFLD50BK/CCT Osprey 50W Carbon Black IP65 CCT Selectable Flood Light With Q-Nex Plug And Play Technology
@@ -377,7 +377,7 @@ EURMEC4M,21.85,InStock,Europa,MEC4M 4 Module Enclosure C/W Lid Metal
 EXDMN1400,1.60,InStock,Duracell,Duracell Procell C Batteries
 EXDMN1500,6.50,InStock,Duracell,Duracell Procell AA Batteries (Pack of 10)
 EXDMN1604,2.49,OutOfStock,Duracell,Duracell Procell 9v Battery
-EXDMN2400,6.50,OutOfStock,Duracell,Duracell Procell AAA Batteries (Pack of 10)
+EXDMN2400,6.50,InStock,Duracell,Duracell Procell AAA Batteries (Pack of 10)
 FKISS4,19.25,InStock,Deligo,Deligo FKISS Photocell Kit
 FLXFP3W,3.61,InStock,Flex7,Flex 7 FP3/W 3 Pin White Plug 16A 230V
 FLXFP4B,4.22,InStock,Flex7,Flex 7 FP4/B 4 Pin Black Plug 16A 230V
@@ -817,7 +817,7 @@ PCH020,6.00,InStock,Armeg,Armeg PCH020 20mm Premium Cobalt Holesaw
 PCH025,7.62,InStock,Armeg,Armeg PCH025 25mm Premium Cobalt Holesaw
 PCH032,8.88,InStock,Armeg,Armeg PCH032 32mm Premium Cobalt Holesaw
 PCH040,10.45,InStock,Armeg,Armeg PCH040 40mm Premium Cobalt Holesaw
-PCH051,10.94,OutOfStock,Armeg,Armeg PCH051 51mm Premium Cobalt Holesaw
+PCH051,10.94,InStock,Armeg,Armeg PCH051 51mm Premium Cobalt Holesaw
 PCH057,12.18,InStock,Armeg,Armeg PCH057 57mm Premium Cobalt Holesaw
 PCH064,12.55,InStock,Armeg,Armeg PCH064 64mm Premium Cobalt Holesaw
 PCH070,12.88,InStock,Armeg,Armeg PCH070 70mm Premium Cobalt Holesaw
