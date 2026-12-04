@@ -48,7 +48,7 @@ ADPSP25M25A,71.50,InStock,Adaptaflex,Adaptaflex SP25/M20/A 25mm Connector Gland 
 ADPSP25M25B,90.00,InStock,Adaptaflex,Adaptaflex SP25/M20/B 25mm Connector Swivel Gland M25 (Pack of 10)
 AICE146,23.17,InStock,Aico,Aico Ei146E Optical Smoke Alarm with Battery Back Up
 AICEI1000G,220.24,InStock,Aico,Aico Ei1000G SmartLINK HomeLINK Gateway
-AICEI1020,116.68,OutOfStock,Aico,Aico Ei1020 Environmental Sensor
+AICEI1020,116.68,InStock,Aico,Aico Ei1020 Environmental Sensor
 AICEI1025,152.57,InStock,Aico,"Aico Ei1025 Temperature, Humidity and CO2 Environmental Sensor"
 AICEI129,29.10,InStock,Aico,Aico Ei129 Switched Input Module
 AICEI144,32.62,InStock,Aico,Aico Ei144 230V Heat Alarm with Alkaline Battery Back Up
@@ -304,7 +304,7 @@ DETG3563,3.07,InStock,Deta,Deta G3563 20A DP Heater Grid Switch
 DETG3565,3.07,InStock,Deta,Deta G3565 20A DP Fan Boost Grid Switch
 DETL1021WH,30.35,InStock,Deta,Deta L1021WH Surface LED Luminaire 14w
 DETL1701WH4,16.16,InStock,Deta,Deta L1701WH4 LED Fire Rated Downlight 4000K White
-DETL2306,20.70,InStock,Deta,Deta L2306 Bulkhead with PIR IP44
+DETL2306,20.70,OutOfStock,Deta,Deta L2306 Bulkhead with PIR IP44
 DETL2843B,20.93,InStock,Deta,Deta L2843B 6 Panel Lantern with PIR Black
 DETL2858LED6,44.09,InStock,Deta,Deta L2858 Up & Down Long Wall Light with PIR & 6500K LED Lamp Stainless Steel
 DETS1200,0.61,InStock,Deta,Deta S1200 1 Gang Blank Plate White
@@ -469,13 +469,13 @@ HAGNB120,8.65,InStock,Hager,Hager NBN120A MCB 1P 10kA/15kA B 20A 1M
 HAGNB132,8.65,InStock,Hager,Hager NBN132A MCB 1P 10kA/15kA B 32A 1M
 HAGNB140,8.90,InStock,Hager,Hager NBN140A MCB 1P 10kA/15kA B 40A 1M
 HAGNC106,8.82,OutOfStock,Hager,Hager NCN106A MCB 1P 10kA/15kA C 6A 1M
-HAGNC110,8.65,OutOfStock,Hager,Hager NCN110A MCB 1P 10kA C 10A 1M
+HAGNC110,8.65,InStock,Hager,Hager NCN110A MCB 1P 10kA C 10A 1M
 HAGNC116,8.65,OutOfStock,Hager,Hager NCN116A MCB 1P 10kA/15kA C 16A 1M
 HAGNC120,8.65,InStock,Hager,Hager NCN120A MCB 1P 10kA/15kA C 20A 1M
 HAGNC132,8.65,InStock,Hager,Hager NCN132A MCB 1P 10kA/15kA C 32A 1M
-HAGNC316,35.53,OutOfStock,Hager,Hager NCN316A MCB 3P 10kA/15kA C 16A 3M
+HAGNC316,35.53,InStock,Hager,Hager NCN316A MCB 3P 10kA/15kA C 16A 3M
 HAGNC320,35.53,InStock,Hager,Hager NCN320A MCB 3P 10kA C 20A 3M
-HAGNC332,35.87,OutOfStock,Hager,Hager NCN332A MCB 3P 10kA/15kA C 32A 3M
+HAGNC332,35.87,InStock,Hager,Hager NCN332A MCB 3P 10kA/15kA C 32A 3M
 HAGNC340,36.56,InStock,Hager,Hager NCN340A MCB 3P 10kA/15kA C 40A 3M
 HAGNC363,41.40,InStock,Hager,Hager NCN363A MCB 3P 10kA/15kA C 63A 3M
 HAGVME109SPD,71.64,InStock,Hager,Hager VME109SPD 9 Way 100A Switch Disconnector Incomer Single Mod Type II SPD Consumer Unit
@@ -594,7 +594,7 @@ KOSTARS/W/BLK,61.61,InStock,Kosnic,Kosnic TARS-W-BLK Tarkine Solar Wall Light Bl
 KOSTARS/W/GRY,61.61,InStock,Kosnic,Kosnic TARS-W-GRY Tarkine Solar Wall Light Grey 250lm 4000K 4.5W IP65
 KOSUEM04/ST,36.04,InStock,Kosnic,Kosnic UEM04/ST 4W Universal Emergency Module Pro Self Test
 LEDR100LED01,27.95,InStock,Robus,Robus R100LED-01 10W LED Golf Bulkhead White 4000K
-LEDR150LED/01,32.47,InStock,Robus,Robus R150LED-01 15W LED Golf Bulkhead White 4000K
+LEDR150LED/01,32.47,OutOfStock,Robus,Robus R150LED-01 15W LED Golf Bulkhead White 4000K
 LEDR8MLED/01,20.23,InStock,Robus,Robus R8MLED-01 LED Bulkhead 3hr 2.6w
 LEDRHKM01540/01,57.74,InStock,Robus,Robus RHKM01540-01 Hawk LED 15W Bulkhead
 LIVWS18/32,3.16,InStock,Live Electrical,Live WS18/32 Live 32A Fuse Holder
@@ -720,7 +720,7 @@ MTMC2B,0.83,InStock,Marshall Tufflex,Marshall Tufflex MC2B Conduit PVC Coupler 2
 MTMC2W,0.83,InStock,Marshall Tufflex,Marshall Tufflex MC2W Conduit PVC Coupler 20mm
 MTMC3W,1.12,InStock,Marshall Tufflex,Marshall Tufflex MC3W Conduit PVC Coupler 25mm
 MTMCG2B,1.08,InStock,Deligo,20mm IP68 Nylon Compression Gland with Locknut Black
-MTMCG2G,94.72,InStock,Deligo,20mm IP68 Nylon Compression Gland with Locknut Grey
+MTMCG2G,9.47,InStock,Deligo,20mm IP68 Nylon Compression Gland with Locknut Grey
 MTMCG2RED,1.08,InStock,Deligo,20mm IP68 Nylon Compression Gland with Locknut Red
 MTMCG2W,1.08,InStock,Deligo,20mm IP68 Nylon Compression Gland with Locknut White
 MTMCG3B,1.57,InStock,Deligo,25mm IP68 Nylon Compression Gland with Locknut Black
