@@ -5768,18 +5768,6 @@
 <g:identifier_exists>no</g:identifier_exists>
 </item>
 <item>
-<g:id>HAGMT125</g:id>
-<g:title>Hager MTN125 25A MCB SP 6kA B 25A 1M</g:title>
-<g:description>The Hager MTN125 is a 25A Type B single pole MCB, 6kA, one module, for domestic consumer units. Key features 25A, Type B Single pole, 1 module 6kA DIN rail Good to know To BS EN 60898. Takes 25mm² rigid or 16mm² flexible. Downloads Catalogue page (PDF) Technical data sheet 1 (PDF) Technical data sheet 2 (PDF) Specifications Standards BS EN 60898 Voltage 230 ~ 400 V Current Rating 25 A Depth 68 mm Width 17.5 mm Cable Capacity 25 (Rigid) 16 (Flexible) mm2 Short Circuit Rating 6 kA Trip Type Type B Mounting DIN Rail Pole Configuration SP Type MCB Product Circuit Breaker</g:description>
-<g:link>https://shop.mosselectrical.co.uk/products/hager-mtn125-25a-mcb-sp-6ka-b-25a-1m</g:link>
-<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGMT125.webp</g:image_link>
-<g:price>2.65 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
-<g:condition>new</g:condition>
-<g:brand>Hager</g:brand>
-<g:identifier_exists>no</g:identifier_exists>
-</item>
-<item>
 <g:id>HAGMT132</g:id>
 <g:title>Hager MTN132 32A MCB SP 6kA B 32A 1M</g:title>
 <g:description>The Hager MTN132 is a 32A, B curve, single pole MCB with a 6kA rating, for domestic and light commercial circuits in Hager consumer units. Key features 32A, B curve Single pole, 1 module (17.5mm) 6kA breaking capacity Takes 25mm² rigid or 16mm² flexible cable DIN rail mounting Good to know To BS EN 60898. Downloads Catalogue page (PDF) Technical data sheet 1 (PDF) Technical data sheet 2 (PDF) Specifications Standards BS EN 60898 CE Approved Y Voltage 230~400 V Current Rating 32 A Depth 68 mm Width 17.5 mm Cable Capacity 25 (Rigid) 16 (Flexible) mm2 Short Circuit Rating 6 kA Trip Type Type B Pole Configuration SP Type MCB Product Circuit Breaker</g:description>
@@ -6127,7 +6115,7 @@
 <item>
 <g:id>HAGWMGB1</g:id>
 <g:title>Hager WMGB1 Sollysta Grid Blank Module White</g:title>
-<g:description>The Hager WMGB1 fills any unused position in a Sollysta grid frame, so the plate looks finished and nothing live is exposed. It snaps into the frame like any other module. How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Modules 1 Size (H x W x D) 60 x 25 x 25mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652259978 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGB1 is a white blank module for the Sollysta grid system. Use it to fill any unused position in a grid plate so the finish stays neat and no live parts are left open. Key features Fills one grid position White glossy finish Urea formaldehyde Snap-on fitting into the grid frame IP20 Good to know Fits any Sollysta grid frame, from the WMGF1 to the WMGF34 . Plate and frame sold separately. Downloads Hager datasheet (PDF) Specifications Product Blank module Size (H x W x D) 60 x 25 x 25mm Face Colour White, glossy Material Urea formaldehyde IP Rating IP20 EAN 5015652259978</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgb1-sollysta-grid-blank-module</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGB1.webp</g:image_link>
 <g:price>1.34 GBP</g:price>
@@ -6139,7 +6127,7 @@
 <item>
 <g:id>HAGWMGF1</g:id>
 <g:title>Hager WMGF1 Sollysta 1 Gang Metal Grid Frame</g:title>
-<g:description>The Hager WMGF1 is the metal grid frame for 1 gang Sollysta grid switches. It screws onto a flush back box, the switch modules clip in from the front, and a WMGP1 front plate covers it. Metal frame, screw mounting onto a flush box Fixing screws included Modules clip in from the front Frames locate to finished wall level How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 1 Material Metal, grey, matt (untreated) EAN 5015652259886 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGF1 is a 1 gang metal grid frame for the Sollysta grid system. It screws to the flush box and holds the grid switch modules, giving a robust, stable fixing before the front plate goes on. Key features Takes up to 1 grid module Metal, matt grey Screw fixing, fixing screws supplied Flush mounting Also suitable for use with cable trunking Good to know Finish it with the WMGP1 front plate. Switch modules clip into the frame from the front, and any spare position takes a WMGB1 blank module . Box not included. Downloads Hager datasheet (PDF) Specifications Gangs 1 Material Metal Colour Grey, matt Mounting Flush, screw fixing Fixing Screws Included EAN 5015652259886</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgf1-sollysta-1-gang-grid-frame</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGF1.webp</g:image_link>
 <g:price>1.02 GBP</g:price>
@@ -6151,7 +6139,7 @@
 <item>
 <g:id>HAGWMGF2</g:id>
 <g:title>Hager WMGF2 Sollysta 2 Gang Metal Grid Frame</g:title>
-<g:description>The Hager WMGF2 is the metal grid frame for 2 gang Sollysta grid switches. It screws onto a flush back box, the switch modules clip in from the front, and a WMGP2 front plate covers it. Metal frame, screw mounting onto a flush box Fixing screws included Modules clip in from the front Frames locate to finished wall level How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 2 Material Metal, grey, matt (untreated) EAN 5015652259893 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGF2 is a 2 gang metal grid frame for the Sollysta grid system. It screws to the flush box and holds the grid switch modules, giving a robust, stable fixing before the front plate goes on. Key features Takes up to 2 grid modules Metal, matt grey Screw fixing, fixing screws supplied Flush mounting Also suitable for use with cable trunking Good to know Finish it with the WMGP2 front plate. Switch modules clip into the frame from the front, and any spare position takes a WMGB1 blank module . Box not included. Downloads Hager datasheet (PDF) Specifications Gangs 2 Material Metal Colour Grey, matt Mounting Flush, screw fixing Fixing Screws Included EAN 5015652259893</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgf2-sollysta-2-gang-grid-frame</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGF2.webp</g:image_link>
 <g:price>1.02 GBP</g:price>
@@ -6163,7 +6151,7 @@
 <item>
 <g:id>HAGWMGF34</g:id>
 <g:title>Hager WMGF34 Sollysta 3/4 Gang Metal Grid Frame</g:title>
-<g:description>The Hager WMGF34 is the metal grid frame for 3 and 4 gang Sollysta grid switches. It screws onto a flush back box, the switch modules clip in from the front, and a WMGP3 or WMGP4 front plate covers it. Metal frame, screw mounting onto a flush box Fixing screws included Modules clip in from the front Frames locate to finished wall level How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 3 and 4 Material Metal, grey, matt (untreated) EAN 5015652259909 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGF34 is a 3 and 4 gang metal grid frame for the Sollysta grid system. It screws to the flush box and holds the grid switch modules, giving a robust, stable fixing before the front plate goes on. Key features Takes up to 4 grid modules Metal, matt grey Screw fixing, fixing screws supplied Flush mounting Also suitable for use with cable trunking Good to know Finish it with the WMGP3 or WMGP4 front plate. Switch modules clip into the frame from the front, and any spare position takes a WMGB1 blank module . Box not included. Downloads Hager datasheet (PDF) Specifications Gangs 3 and 4 Material Metal Colour Grey, matt Mounting Flush, screw fixing Fixing Screws Included EAN 5015652259909</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgf34-sollysta-3-4-gang-grid-frame</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGF34.webp</g:image_link>
 <g:price>1.45 GBP</g:price>
@@ -6175,7 +6163,7 @@
 <item>
 <g:id>HAGWMGKS/EL</g:id>
 <g:title>Hager WMGKS/EL Sollysta 20A DP Grid Key Switch Emergency Lighting Test</g:title>
-<g:description>The Hager WMGKS/EL is a key operated 20A double pole grid switch, marked for emergency lighting test. Fit it on the supply to emergency fittings so only someone with the key can run the periodic test, and nobody switches it off by accident. Key operated, so the circuit cannot be switched by mistake Marked for emergency lighting test Double pole, 20A, 250V One grid module How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Poles Double pole Modules 1 Size (H x W x D) 60 x 25 x 24mm Finish White, urea formaldehyde IP rating IP20 EAN 5015652272274 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGKS/EL is a 20A double pole key operated grid switch, printed "EMG LTG TEST". It gives authorised, key-only access for testing emergency lighting, so the test switch cannot be operated by accident. Key features 20A, double pole Key operated Printed "EMG LTG TEST", laser-printed for permanent marking All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Used to simulate a mains failure when testing emergency lighting. Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 A Voltage 250 V Pole Configuration Double Pole Operation Key switch Size (H x W x D) 60 x 25 x 24mm Face Colour White Material Urea formaldehyde IP Rating IP20 EAN 5015652272274</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgks-el-sollysta-20a-dp-grid-key-switch</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGKS_21EL.webp</g:image_link>
 <g:price>8.33 GBP</g:price>
@@ -6187,7 +6175,7 @@
 <item>
 <g:id>HAGWMGP1</g:id>
 <g:title>Hager WMGP1 Sollysta 1 Gang Grid Front Plate White Moulded</g:title>
-<g:description>The Hager WMGP1 is a 1 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position with up to 1 modules, for kitchens, utility rooms and anywhere you want several appliance switches in one neat plate. Takes 1 grid module Pair with the WMGF1 grid frame White glossy moulded finish IP20, for indoor use How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 1 Size (H x W x D) 86 x 86 x 7.50mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652259916 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGP1 is a 1 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position holding up to 1 grid module, so you can group appliance switches in one neat plate above a kitchen worktop or in a utility room. Key features Takes 1 grid module White glossy finish Urea formaldehyde Screws to the grid frame IP20, for indoor use Good to know Use with the WMGF1 grid frame . Frame and switch modules are sold separately. Fill any spare position with a WMGB1 blank module . Downloads Hager datasheet (PDF) Specifications Gangs 1 Size (H x W x D) 86 x 86 x 7.5mm Face Colour White, glossy Material Urea formaldehyde IP Rating IP20 EAN 5015652259916</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgp1-sollysta-1-gang-grid-plate</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGP1.webp</g:image_link>
 <g:price>1.04 GBP</g:price>
@@ -6199,7 +6187,7 @@
 <item>
 <g:id>HAGWMGP2</g:id>
 <g:title>Hager WMGP2 Sollysta 2 Gang Grid Front Plate White Moulded</g:title>
-<g:description>The Hager WMGP2 is a 2 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position with up to 2 modules, for kitchens, utility rooms and anywhere you want several appliance switches in one neat plate. Takes 2 grid modules Pair with the WMGF2 grid frame White glossy moulded finish IP20, for indoor use How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 2 Size (H x W x D) 86 x 86 x 7.50mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652259923 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGP2 is a 2 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position holding up to 2 grid modules, so you can group appliance switches in one neat plate above a kitchen worktop or in a utility room. Key features Takes 2 grid modules White glossy finish Urea formaldehyde Screws to the grid frame IP20, for indoor use Good to know Use with the WMGF2 grid frame . Frame and switch modules are sold separately. Fill any spare position with a WMGB1 blank module . Downloads Hager datasheet (PDF) Specifications Gangs 2 Size (H x W x D) 86 x 86 x 7.5mm Face Colour White, glossy Material Urea formaldehyde IP Rating IP20 EAN 5015652259923</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgp2-sollysta-2-gang-grid-plate</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGP2.webp</g:image_link>
 <g:price>1.04 GBP</g:price>
@@ -6211,7 +6199,7 @@
 <item>
 <g:id>HAGWMGP3</g:id>
 <g:title>Hager WMGP3 Sollysta 3 Gang Grid Front Plate White Moulded</g:title>
-<g:description>The Hager WMGP3 is a 3 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position with up to 3 modules, for kitchens, utility rooms and anywhere you want several appliance switches in one neat plate. Takes 3 grid modules Pair with the WMGF34 grid frame White glossy moulded finish IP20, for indoor use How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 3 Size (H x W x D) 86 x 146 x 7.50mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652259930 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGP3 is a 3 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position holding up to 3 grid modules, so you can group appliance switches in one neat plate above a kitchen worktop or in a utility room. Key features Takes 3 grid modules White glossy finish Urea formaldehyde Screws to the grid frame IP20, for indoor use Good to know Use with the WMGF34 grid frame . Frame and switch modules are sold separately. Fill any spare position with a WMGB1 blank module . Downloads Hager datasheet (PDF) Specifications Gangs 3 Size (H x W x D) 86 x 146 x 7.5mm Face Colour White, glossy Material Urea formaldehyde IP Rating IP20 EAN 5015652259930</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgp3-sollysta-3-gang-grid-plate</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGP3.webp</g:image_link>
 <g:price>2.27 GBP</g:price>
@@ -6223,7 +6211,7 @@
 <item>
 <g:id>HAGWMGP4</g:id>
 <g:title>Hager WMGP4 Sollysta 4 Gang Grid Front Plate White Moulded</g:title>
-<g:description>The Hager WMGP4 is a 4 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position with up to 4 modules, for kitchens, utility rooms and anywhere you want several appliance switches in one neat plate. Takes 4 grid modules Pair with the WMGF34 grid frame White glossy moulded finish IP20, for indoor use How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 4 Size (H x W x D) 86 x 146 x 7.50mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652259947 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGP4 is a 4 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position holding up to 4 grid modules, so you can group appliance switches in one neat plate above a kitchen worktop or in a utility room. Key features Takes 4 grid modules White glossy finish Urea formaldehyde Screws to the grid frame IP20, for indoor use Good to know Use with the WMGF34 grid frame . Frame and switch modules are sold separately. Fill any spare position with a WMGB1 blank module . Downloads Hager datasheet (PDF) Specifications Gangs 4 Size (H x W x D) 86 x 146 x 7.5mm Face Colour White, glossy Material Urea formaldehyde IP Rating IP20 EAN 5015652259947</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgp4-sollysta-4-gang-grid-plate</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGP4.webp</g:image_link>
 <g:price>2.27 GBP</g:price>
@@ -6235,7 +6223,7 @@
 <item>
 <g:id>HAGWMGP6</g:id>
 <g:title>Hager WMGP6 Sollysta 6 Gang Grid Front Plate White Moulded</g:title>
-<g:description>The Hager WMGP6 is a 6 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position with up to 6 modules, for kitchens, utility rooms and anywhere you want several appliance switches in one neat plate. Takes 6 grid modules Grid frame sold separately, check frame size with the counter White glossy moulded finish IP20, for indoor use How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Gangs 6 Size (H x W x D) 146 x 146 x 7.50mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652259954 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGP6 is a 6 gang white moulded front plate for the Sollysta grid system. It finishes a grid switch position holding up to 6 grid modules, so you can group appliance switches in one neat plate above a kitchen worktop or in a utility room. Key features Takes 6 grid modules White glossy finish Urea formaldehyde Screws to the grid frame IP20, for indoor use Good to know Pair with a 6 gang flush back box and a suitable grid frame. Frame and switch modules are sold separately. Fill any spare position with a WMGB1 blank module . Downloads Hager datasheet (PDF) Specifications Gangs 6 Size (H x W x D) 146 x 146 x 7.5mm Face Colour White, glossy Material Urea formaldehyde IP Rating IP20 EAN 5015652259954</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgp6-sollysta-6-gang-grid-plate</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGP6.webp</g:image_link>
 <g:price>5.28 GBP</g:price>
@@ -6247,7 +6235,7 @@
 <item>
 <g:id>HAGWMGS12</g:id>
 <g:title>Hager WMGS12 Sollysta 20AX 2 Way Grid Switch White</g:title>
-<g:description>The Hager WMGS12 is a 20AX single pole 2 way grid switch for the Sollysta grid system. Use it for one way or two way switching of lighting and small loads. One grid module, clips in from the front Clear terminal markings White glossy finish How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Modules 1 Size 59 x 25mm Build-in depth 13.1mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652259992 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGS12 is a 20AX 2 way single pole grid switch for the Sollysta grid system. It controls lighting from two places and is fully rated to 20A for fluorescent and LED loads. Key features 20AX, single pole, 2 way Rated for fluorescent and LED loads Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know For 3 or more switching points, add the WMGS16 intermediate . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 AX Voltage 250 V Pole Configuration Single Pole Switching 2 Way Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015652259992</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgs12-sollysta-20a-2-way-grid-switch</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGS12.webp</g:image_link>
 <g:price>4.10 GBP</g:price>
@@ -6257,9 +6245,33 @@
 <g:mpn>WMGS12</g:mpn>
 </item>
 <item>
+<g:id>HAGWMGS16</g:id>
+<g:title>Hager WMGS16 Sollysta 20A Intermediate Grid Switch White</g:title>
+<g:description>The Hager WMGS16 is a 20A intermediate grid switch for the Sollysta grid system. Fit it between two 2 way switches to control lighting from three or more places, such as corridors and landings. Key features 20A, intermediate Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Use with two WMGS12 2 way switches . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 A Voltage 250 V Switching Intermediate Build-in Depth 13.1mm Face Colour White, glossy Material Duroplastic EAN 5015652260004</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/hager-wmgs16-sollysta-20a-intermediate-grid-switch</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGS12_44b3795d-03e1-4c6f-ba30-2566caba3dae.webp</g:image_link>
+<g:price>7.55 GBP</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Hager</g:brand>
+<g:mpn>WMGS16</g:mpn>
+</item>
+<item>
+<g:id>HAGWMGS22R</g:id>
+<g:title>Hager WMGS22R Sollysta 20A 2 Way Retractive Grid Switch White</g:title>
+<g:description>The Hager WMGS22R is a 20A 2 way retractive grid switch for the Sollysta grid system. It gives a momentary action, for latching relays and lighting dimming systems in commercial installations. Key features 20A, 2 way, retractive (momentary) For latching relays and dimming systems Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Springs back after each press, so it is not for standard on/off lighting. Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 A Voltage 250 V Switching 2 Way retractive Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015652260011</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/hager-wmgs22r-sollysta-20a-retractive-grid-switch</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGS12_848a0498-af17-4c87-b175-9466302ca3a1.webp</g:image_link>
+<g:price>7.55 GBP</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Hager</g:brand>
+<g:mpn>WMGS22R</g:mpn>
+</item>
+<item>
 <g:id>HAGWMGSDP2/CHD</g:id>
 <g:title>Hager WMGSDP2/CHD Sollysta 20A DP Grid Switch Marked Cooker Hood</g:title>
-<g:description>The Hager WMGSDP2/CHD is a 20A double pole grid switch printed 'COOKER HOOD', so everyone knows what it isolates. Line it up with the other labelled switches in a kitchen or utility grid plate. Printed 'COOKER HOOD' Double pole isolation, 20A 250V One grid module, clips in from the front White glossy finish How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Poles Double pole Legend COOKER HOOD Modules 1 Size 59 x 25mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652260042 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGSDP2/CHD is a 20A double pole grid switch module marked 'Cooker hood'. Fit it in a Sollysta grid plate to give a clearly labelled isolation switch for the cooker hood, usually grouped with other appliance switches above a kitchen worktop. Key features 20A, double pole, 1 way Marked 'Cooker hood' White glossy finish Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Other marked switches: extract fan , fan boost , fridge freezer , tumble dryer , washing machine . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 A Voltage 250 V Pole Configuration Double Pole Marking Cooker hood Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015652260042</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgsdp2-chd-sollysta-20a-dp-grid-switch</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGSDP2_21CHD.webp</g:image_link>
 <g:price>3.82 GBP</g:price>
@@ -6271,7 +6283,7 @@
 <item>
 <g:id>HAGWMGSDP2/EF</g:id>
 <g:title>Hager WMGSDP2/EF Sollysta 20A DP Grid Switch Marked Extract Fan</g:title>
-<g:description>The Hager WMGSDP2/EF is a 20A double pole grid switch printed 'EXTRACT FAN', so everyone knows what it isolates. Line it up with the other labelled switches in a kitchen or utility grid plate. Printed 'EXTRACT FAN' Double pole isolation, 20A 250V One grid module, clips in from the front White glossy finish How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Poles Double pole Legend EXTRACT FAN Modules 1 Size 59 x 25mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652260066 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGSDP2/EF is a 20A double pole grid switch module marked 'Extract fan'. Fit it in a Sollysta grid plate to give a clearly labelled isolation switch for the extract fan, usually grouped with other appliance switches above a kitchen worktop. Key features 20A, double pole, 1 way Marked 'Extract fan' White glossy finish Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Other marked switches: cooker hood , fan boost , fridge freezer , tumble dryer , washing machine . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 AX Voltage 250 V Pole Configuration Double Pole Marking Extract fan Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015652260066</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgsdp2-ef-sollysta-20a-dp-grid-switch-extract-fan</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGSDP2_21EF.webp</g:image_link>
 <g:price>3.82 GBP</g:price>
@@ -6283,7 +6295,7 @@
 <item>
 <g:id>HAGWMGSDP2/FB</g:id>
 <g:title>Hager WMGSDP2/FB Sollysta 20A DP Grid Switch Marked Fan Boost</g:title>
-<g:description>The Hager WMGSDP2/FB is a 20A double pole grid switch printed 'FAN BOOST', so everyone knows what it isolates. Line it up with the other labelled switches in a kitchen or utility grid plate. Printed 'FAN BOOST' Double pole isolation, 20A 250V One grid module, clips in from the front White glossy finish How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Poles Double pole Legend FAN BOOST Modules 1 Size 59 x 25mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015654747473 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGSDP2/FB is a 20A double pole grid switch module marked 'Fan boost'. Fit it in a Sollysta grid plate to give a clearly labelled isolation switch for the fan boost, usually grouped with other appliance switches above a kitchen worktop. Key features 20A, double pole, 1 way Marked 'Fan boost' White glossy finish Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Other marked switches: cooker hood , extract fan , fridge freezer , tumble dryer , washing machine . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 A Voltage 250 V Pole Configuration Double Pole Marking Fan boost Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015654747473</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgsdp2-fb-sollysta-20a-dp-grid-switch</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGSDP2_FB.webp</g:image_link>
 <g:price>3.82 GBP</g:price>
@@ -6295,7 +6307,7 @@
 <item>
 <g:id>HAGWMGSDP2/FF</g:id>
 <g:title>Hager WMGSDP2/FF Sollysta 20A DP Grid Switch Marked Fridge Freezer</g:title>
-<g:description>The Hager WMGSDP2/FF is a 20A double pole grid switch printed 'FRIDGE FREEZER', so everyone knows what it isolates. Line it up with the other labelled switches in a kitchen or utility grid plate. Printed 'FRIDGE FREEZER' Double pole isolation, 20A 250V One grid module, clips in from the front White glossy finish How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Poles Double pole Legend FRIDGE FREEZER Modules 1 Size 59 x 25mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652260073 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGSDP2/FF is a 20A double pole grid switch module marked 'Fridge freezer'. Fit it in a Sollysta grid plate to give a clearly labelled isolation switch for the fridge freezer, usually grouped with other appliance switches above a kitchen worktop. Key features 20A, double pole, 1 way Marked 'Fridge freezer' White glossy finish Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Other marked switches: cooker hood , extract fan , fan boost , tumble dryer , washing machine . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 AX Voltage 250 V Pole Configuration Double Pole Marking Fridge freezer Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015652260073</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgsdp2-ff-sollysta-20a-dp-grid-switch-fridge-freezer</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGSDP2_21FF.webp</g:image_link>
 <g:price>3.82 GBP</g:price>
@@ -6307,7 +6319,7 @@
 <item>
 <g:id>HAGWMGSDP2/TD</g:id>
 <g:title>Hager WMGSDP2/TD Sollysta 20A DP Grid Switch Marked Tumble Dryer</g:title>
-<g:description>The Hager WMGSDP2/TD is a 20A double pole grid switch printed 'TUMBLE DRYER', so everyone knows what it isolates. Line it up with the other labelled switches in a kitchen or utility grid plate. Printed 'TUMBLE DRYER' Double pole isolation, 20A 250V One grid module, clips in from the front White glossy finish How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Poles Double pole Legend TUMBLE DRYER Modules 1 Size 59 x 25mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652260134 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGSDP2/TD is a 20A double pole grid switch module marked 'Tumble dryer'. Fit it in a Sollysta grid plate to give a clearly labelled isolation switch for the tumble dryer, usually grouped with other appliance switches above a kitchen worktop. Key features 20A, double pole, 1 way Marked 'Tumble dryer' White glossy finish Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Other marked switches: cooker hood , extract fan , fan boost , fridge freezer , washing machine . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 AX Voltage 250 V Pole Configuration Double Pole Marking Tumble dryer Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015652260134</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgsdp2-td-sollysta-20a-dp-grid-switch-tumble-dryer</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGSDP2_21TD.webp</g:image_link>
 <g:price>3.82 GBP</g:price>
@@ -6319,7 +6331,7 @@
 <item>
 <g:id>HAGWMGSDP2/WM</g:id>
 <g:title>Hager WMGSDP2/WM Sollysta 20A DP Grid Switch Marked Washing Machine</g:title>
-<g:description>The Hager WMGSDP2/WM is a 20A double pole grid switch printed 'WASHING MACHINE', so everyone knows what it isolates. Line it up with the other labelled switches in a kitchen or utility grid plate. Printed 'WASHING MACHINE' Double pole isolation, 20A 250V One grid module, clips in from the front White glossy finish How Sollysta grid fits together A metal grid frame screws to the flush back box. Switch modules clip into the frame from the front, with the terminal screws still reachable, and a moulded front plate finishes it off. Plates, frames and modules are sold separately. Fill any spare position with a WMGB1 blank. Specifications Rating 20A 250V Poles Double pole Legend WASHING MACHINE Modules 1 Size 59 x 25mm Finish White glossy, urea formaldehyde IP rating IP20 EAN 5015652260158 Downloads Hager datasheet (PDF)</g:description>
+<g:description>The Hager WMGSDP2/WM is a 20A double pole grid switch module marked 'Washing machine'. Fit it in a Sollysta grid plate to give a clearly labelled isolation switch for the washing machine, usually grouped with other appliance switches above a kitchen worktop. Key features 20A, double pole, 1 way Marked 'Washing machine' White glossy finish Clear terminal markings All terminals face one direction Screwdriver lead-in mouldings and captive screws Push-fits into the grid frame Good to know Other marked switches: cooker hood , extract fan , fan boost , fridge freezer , tumble dryer . Fits any Sollysta grid frame; frame and plate sold separately. Downloads Hager datasheet (PDF) Specifications Current Rating 20 AX Voltage 250 V Pole Configuration Double Pole Marking Washing machine Build-in Depth 13.1mm Face Colour White, glossy Material Urea formaldehyde EAN 5015652260158</g:description>
 <g:link>https://shop.mosselectrical.co.uk/products/hager-wmgsdp2-wm-sollysta-20a-dp-grid-switch-washing-machine</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WMGSDP2_21WM.webp</g:image_link>
 <g:price>3.82 GBP</g:price>
@@ -6626,19 +6638,6 @@
 <g:brand>Hager</g:brand>
 <g:gtin>5015652261216</g:gtin>
 <g:mpn>WMSSU83/FF</g:mpn>
-</item>
-<item>
-<g:id>HAGWMSSU83/TD</g:id>
-<g:title>Hager Sollysta WMSSU83/TD 13A Switched Fused Spur "Tumble Dryer" White</g:title>
-<g:description>The Hager Sollysta WMSSU83/TD is a 13A double pole switched fused connection unit printed "Tumble Dryer", in white moulded plastic, so it's clear which switch isolates the dryer. Key features 13A, double pole switched Printed "Tumble Dryer" legend Fuse fitted White moulded Fits 25mm box Good to know To BS EN 1363-4. Other legends are available in the same range. Downloads Catalogue page 1 (PDF) Catalogue page 2 (PDF) Technical data sheet 1 (PDF) Technical data sheet 2 (PDF) Specifications Gangs 1 Gang Standards BSEN1363-4 Voltage 230 V Current Rating 13 A Width 86 mm Height 30.3 mm Length 86 mm Mounting Box Minimum Depth 25 mm Fixing Centres 60 mm Rocker Colour White Face Colour White Body Material Urea-formaldehyde USB N RJ45 Cat 6 N RJ45 Cat 5E N RJ11 N Satellite N FM/DAB N TV Socket N Telephone Secondary N Telephone Master N Legend Tumble Dryer Mounting Flush Lockable? N Fuse Fitted Y Flex Outlet N Pole Configuration Double Pole (2P) Neon Indicator N Includes RCD? N Includes 13A Switch Socket? N Ways 1 Way Switched/Unswitched Switched Product Connection Unit</g:description>
-<g:link>https://shop.mosselectrical.co.uk/products/hager-sollysta-wmssu83-td-13a-switched-fused-spur-tumble-dryer-white</g:link>
-<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/HAGWMSSU83_TD.webp</g:image_link>
-<g:price>7.80 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
-<g:condition>new</g:condition>
-<g:brand>Hager</g:brand>
-<g:gtin>5015652261315</g:gtin>
-<g:mpn>WMSSU83/TD</g:mpn>
 </item>
 <item>
 <g:id>HAGWMSSU83/WM</g:id>
@@ -7526,6 +7525,54 @@
 <g:condition>new</g:condition>
 <g:brand>Kosnic</g:brand>
 <g:gtin>5061034767265</g:gtin>
+</item>
+<item>
+<g:id>KOSRHIC30-SCT</g:id>
+<g:title>Kosnic RHIC30-SCT Rhine Coastal LED Floodlight</g:title>
+<g:description>The Kosnic Rhine Coastal RHIC30-SCT is a 30W LED floodlight, in grey, built for coastal and exposed sites. Wattage and colour temperature are both switchable: run it at 30W or drop it to 10W or 20W, and choose 3000K, 4000K or 6500K. For driveways, yards, car parks and outside buildings near the sea. Key features 30W LED, switchable to 10W or 20W Up to 3,450 lumens (4000K, 30W) Switchable 3000K, 4000K or 6500K Suitable for coastal installation IP65, IK06 110° beam, die-cast aluminium, slim profile 2000V surge protection (L to GND) 1m H05RN-F 3 x 1mm² cable Good to know Takes an optional Kosnic plug-in emergency module, sold separately. Set to 3000K it is wildlife friendly. 220-240V, CRI above 80, power factor 0.90, works from -20°C to 50°C. Rated life 87,000 hours (L80B10). 3 year warranty. Choose Your Rhine Coastal Without sensor: 30W (this one), 50W . With PIR sensor: 30W , 50W . FAQs Can I change the wattage? Yes. Choose 30W, 10W or 20W. Can I change the colour? Yes. Choose 3000K, 4000K or 6500K. Can it go near the sea? Yes. The Rhine Coastal is designed for coastal installation, and is IP65 and IK06 rated. Is there an emergency version? An optional plug-in emergency module fits this floodlight, sold separately. Call us on 01656 765300. What is the warranty? 3 years. Rated life is 87,000 hours (L80B10). Downloads Datasheet (PDF)</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/kosnic-rhic30-sct-rhine-coastal-floodlight</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/kosnic-rhine-coastal-floodlight_e2f487cf-29fc-46ce-bc9a-bb06693e3dfa.webp</g:image_link>
+<g:price>22.16 GBP</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Kosnic</g:brand>
+<g:mpn>RHIC30-SCT</g:mpn>
+</item>
+<item>
+<g:id>KOSRHIC30-SCT/S</g:id>
+<g:title>Kosnic RHIC30-SCT/S Rhine Coastal LED Floodlight with PIR</g:title>
+<g:description>The Kosnic Rhine Coastal RHIC30-SCT/S is a 30W LED floodlight with built-in PIR sensor, in grey, built for coastal and exposed sites. Wattage and colour temperature are both switchable: run it at 30W or drop it to 10W or 20W, and choose 3000K, 4000K or 6500K. For driveways, yards, car parks and outside buildings near the sea. Key features 30W LED, switchable to 10W or 20W Up to 3,450 lumens (4000K, 30W) Switchable 3000K, 4000K or 6500K Adjustable PIR sensor Suitable for coastal installation IP65, IK06 110° beam, die-cast aluminium, slim profile 2000V surge protection (L to GND) 1m H05RN-F 3 x 1mm² cable Good to know Takes an optional Kosnic plug-in emergency module, sold separately. Set to 3000K it is wildlife friendly. Can be set up with the Kosnic Uni-Remote. To override the PIR and keep the light on, switch it off and on twice within 3 seconds. 220-240V, CRI above 80, power factor 0.90, works from -20°C to 50°C. Rated life 87,000 hours (L80B10). 3 year warranty. Choose Your Rhine Coastal Without sensor: 30W , 50W . With PIR sensor: 30W (this one), 50W . FAQs Can I change the wattage? Yes. Choose 30W, 10W or 20W. Can I change the colour? Yes. Choose 3000K, 4000K or 6500K. Is the PIR adjustable? Yes, and it can be set up with the Kosnic Uni-Remote. Can it go near the sea? Yes. The Rhine Coastal is designed for coastal installation, and is IP65 and IK06 rated. Is there an emergency version? An optional plug-in emergency module fits this floodlight, sold separately. Call us on 01656 765300. What is the warranty? 3 years. Rated life is 87,000 hours (L80B10). Downloads Datasheet (PDF)</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/kosnic-rhic30-sct-s-rhine-coastal-floodlight</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/kosnic-rhine-coastal-floodlight-pir_956a9c3f-8f4d-40a3-8f90-353d06124e45.webp</g:image_link>
+<g:price>32.53 GBP</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Kosnic</g:brand>
+<g:mpn>RHIC30-SCT/S</g:mpn>
+</item>
+<item>
+<g:id>KOSRHIC50-SCT</g:id>
+<g:title>Kosnic RHIC50-SCT Rhine Coastal LED Floodlight</g:title>
+<g:description>The Kosnic Rhine Coastal RHIC50-SCT is a 50W LED floodlight, in grey, built for coastal and exposed sites. Wattage and colour temperature are both switchable: run it at 50W or drop it to 20W or 30W, and choose 3000K, 4000K or 6500K. For driveways, yards, car parks and outside buildings near the sea. Key features 50W LED, switchable to 20W or 30W Up to 5,750 lumens (4000K, 50W) Switchable 3000K, 4000K or 6500K Suitable for coastal installation IP65, IK06 110° beam, die-cast aluminium, slim profile 2000V surge protection (L to GND) 1m H05RN-F 3 x 1mm² cable Good to know Takes an optional Kosnic plug-in emergency module, sold separately. Set to 3000K it is wildlife friendly. 220-240V, CRI above 80, power factor 0.90, works from -20°C to 50°C. Rated life 87,000 hours (L80B10). 3 year warranty. Choose Your Rhine Coastal Without sensor: 30W , 50W (this one). With PIR sensor: 30W , 50W . FAQs Can I change the wattage? Yes. Choose 50W, 20W or 30W. Can I change the colour? Yes. Choose 3000K, 4000K or 6500K. Can it go near the sea? Yes. The Rhine Coastal is designed for coastal installation, and is IP65 and IK06 rated. Is there an emergency version? An optional plug-in emergency module fits this floodlight, sold separately. Call us on 01656 765300. What is the warranty? 3 years. Rated life is 87,000 hours (L80B10). Downloads Datasheet (PDF)</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/kosnic-rhic50-sct-rhine-coastal-floodlight</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/kosnic-rhine-coastal-floodlight_69847a95-2d02-47ce-bf50-60e0729061f9.webp</g:image_link>
+<g:price>29.59 GBP</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Kosnic</g:brand>
+<g:mpn>RHIC50-SCT</g:mpn>
+</item>
+<item>
+<g:id>KOSRHIC50-SCT/S</g:id>
+<g:title>Kosnic RHIC50-SCT/S Rhine Coastal LED Floodlight with PIR</g:title>
+<g:description>The Kosnic Rhine Coastal RHIC50-SCT/S is a 50W LED floodlight with built-in PIR sensor, in grey, built for coastal and exposed sites. Wattage and colour temperature are both switchable: run it at 50W or drop it to 20W or 30W, and choose 3000K, 4000K or 6500K. For driveways, yards, car parks and outside buildings near the sea. Key features 50W LED, switchable to 20W or 30W Up to 5,750 lumens (4000K, 50W) Switchable 3000K, 4000K or 6500K Adjustable PIR sensor Suitable for coastal installation IP65, IK06 110° beam, die-cast aluminium, slim profile 2000V surge protection (L to GND) 1m H05RN-F 3 x 1mm² cable Good to know Takes an optional Kosnic plug-in emergency module, sold separately. Set to 3000K it is wildlife friendly. Can be set up with the Kosnic Uni-Remote. To override the PIR and keep the light on, switch it off and on twice within 3 seconds. 220-240V, CRI above 80, power factor 0.90, works from -20°C to 50°C. Rated life 87,000 hours (L80B10). 3 year warranty. Choose Your Rhine Coastal Without sensor: 30W , 50W . With PIR sensor: 30W , 50W (this one). FAQs Can I change the wattage? Yes. Choose 50W, 20W or 30W. Can I change the colour? Yes. Choose 3000K, 4000K or 6500K. Is the PIR adjustable? Yes, and it can be set up with the Kosnic Uni-Remote. Can it go near the sea? Yes. The Rhine Coastal is designed for coastal installation, and is IP65 and IK06 rated. Is there an emergency version? An optional plug-in emergency module fits this floodlight, sold separately. Call us on 01656 765300. What is the warranty? 3 years. Rated life is 87,000 hours (L80B10). Downloads Datasheet (PDF)</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/kosnic-rhic50-sct-s-rhine-coastal-floodlight</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/kosnic-rhine-coastal-floodlight-pir_46e003da-8881-4fbf-9a55-d900a4c41ec9.webp</g:image_link>
+<g:price>40.09 GBP</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Kosnic</g:brand>
+<g:mpn>RHIC50-SCT/S</g:mpn>
 </item>
 <item>
 <g:id>KOSRMWDC</g:id>
@@ -11740,19 +11787,6 @@
 <g:mpn>473849</g:mpn>
 </item>
 <item>
-<g:id>VEN477436B</g:id>
-<g:title>Vent Axia 477436B Silent Fan 100mm Fixed Speed, Intermittent, Humidistat Model, Closed Grille</g:title>
-<g:description>The Vent-Axia Silent Fan 477436B is a 100mm intermittent bathroom fan with humidistat and closed grille, running from just 12dB(A). Humidity controlled with a fixed 15 minute timer overrun, and suitable for wall, ceiling, window and panel mounting. Key features 100mm, intermittent Humidistat From 12dB(A) IPX5, Zone 1 2 speeds set at install Backdraught shutters Good to know Meets Approved Documents F and L. Not sure which Vent-Axia fan you need? Read our guide: Which Vent-Axia Extractor Fan Do I Need? A Room by Room Guide . Downloads Brochure (PDF) Specifications Model VASF100HT Duct size 100 mm Noise From 12 dB(A) Rating IPX5, Zone 1 Control Humidistat with 15 min timer</g:description>
-<g:link>https://shop.mosselectrical.co.uk/products/vent-axia-477436b-silent-fan-100mm-fixed-speed-intermittent-humidistat</g:link>
-<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/VEN477436B.webp</g:image_link>
-<g:price>99.22 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
-<g:condition>new</g:condition>
-<g:brand>Vent-Axia</g:brand>
-<g:gtin>5015135790844</g:gtin>
-<g:mpn>477436B</g:mpn>
-</item>
-<item>
 <g:id>VEN479091</g:id>
 <g:title>Vent-Axia Lo-Carbon PureAir Home Positive Input Ventilation Unit with Heater, Up to 4 Bedrooms 479091</g:title>
 <g:description>The Vent-Axia Lo-Carbon PureAir Home with heater is a positive input ventilation (PIV) unit that fits out of sight in the loft. It helps prevent condensation and mould and improves air quality in homes up to four bedrooms. Key features Positive input ventilation with heater Helps prevent condensation and mould Whole-house air purification and humidity control Up to 4 bedrooms Built-in control unit Variable height and depth Good to know BBA approved. 5 years maintenance free. New to PIV? Read our guide: Positive Input Ventilation (PIV): Will It Stop Condensation and Mould? Which Rooms Still Need An Extract Fan? PIV covers the whole house, but bathrooms, en-suites and utility rooms still need their own extract fan, such as the Vent-Axia Revive 7 or the continuous running PureAir Cleanse 100 . FAQs How many bedrooms does it cover? Up to four. Where does it go? In the loft, on the joists or hung from a roof beam. The diffuser goes over the landing or stairwell, at least 1m from a smoke alarm. Will it make the house cold? The built-in 500W heater warms incoming air when the loft is below 10°C. The installer can set this between 5°C and 20°C. Can I fit it myself? The wiring must be done by a qualified electrician, to a 3A switched fused spur. Downloads Datasheet (PDF)</g:description>
@@ -12279,32 +12313,6 @@
 <g:mpn>DSF100M</g:mpn>
 </item>
 <item>
-<g:id>WYLDSF60M</g:id>
-<g:title>Wylex DSF60M Switch Fuse Isolator Unit 60A Metal Enclosure</g:title>
-<g:description>The Wylex DSF60M is a double pole switch fuse in an all-metal enclosure, with a 60A cartridge fuse fitted. The switch itself is rated 100A. It gives a lockable, fused point of isolation for single phase supplies. Key features 100A rated switch, 60A fuse fitted Double pole All-metal enclosure Lockable off for safe isolation 16kA rated short-circuit current Takes 35mm² line and neutral, 16mm² earth Good to know To BS EN 60947-3. 302 x 178 x 111mm. Rated 230-400V AC. Which switch fuse or board do I need? See our guide: Which Consumer Unit Do I Need? . Downloads Technical data sheet (PDF) Installation instructions (PDF) Specifications UKCA Approved Y CE Approved Y Rated Short Circuit Withstand Current 16 kA Voltage Rating 400 V Rated Current 100 A Material Metal c/w Fuses Y Enclosed Y Lockable? Y Switched Y Ingress Protection IP20 Terminal Type Screw connection Mounting Type Surface Number of Poles 2P Type Enclosed Product Switchfuse</g:description>
-<g:link>https://shop.mosselectrical.co.uk/products/wylex-dsf60m-switch-fuse-isolator-unit-60a-metal-enclosure</g:link>
-<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WYLDSF60M.jpg</g:image_link>
-<g:price>87.28 GBP</g:price>
-<g:availability>in_stock</g:availability>
-<g:condition>new</g:condition>
-<g:brand>Wylex</g:brand>
-<g:gtin>5013601086859</g:gtin>
-<g:mpn>DSF60M</g:mpn>
-</item>
-<item>
-<g:id>WYLDSF80M</g:id>
-<g:title>Wylex DSF80M Switch Fuse Isolator Unit 80A Metal Enclosure</g:title>
-<g:description>The Wylex DSF80M is a double pole switch fuse in an all-metal enclosure, with an 80A cartridge fuse fitted. The switch itself is rated 100A. It gives a lockable, fused point of isolation for single phase supplies. Key features 100A rated switch, 80A fuse fitted Double pole All-metal enclosure Lockable off for safe isolation 16kA rated short-circuit current Takes 35mm² line and neutral, 16mm² earth Good to know To BS EN 60947-3. 302 x 178 x 111mm. Rated 230-400V AC. Which switch fuse or board do I need? See our guide: Which Consumer Unit Do I Need? . Downloads Technical data sheet (PDF) Installation instructions (PDF) Specifications UKCA Approved Y CE Approved Y Rated Short Circuit Withstand Current 16 kA Voltage Rating 400 V Rated Current 100 A Material Metal c/w Fuses Y Enclosed Y Lockable? Y Switched Y Ingress Protection IP20 Terminal Type Screw connection Mounting Type Surface Number of Poles 2P Type Enclosed Product Switchfuse</g:description>
-<g:link>https://shop.mosselectrical.co.uk/products/wylex-dsf80m-switch-fuse-isolator-unit-80a-metal-enclosure</g:link>
-<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WYLDSF80M.jpg</g:image_link>
-<g:price>87.28 GBP</g:price>
-<g:availability>in_stock</g:availability>
-<g:condition>new</g:condition>
-<g:brand>Wylex</g:brand>
-<g:gtin>5013601086781</g:gtin>
-<g:mpn>DSF80M</g:mpn>
-</item>
-<item>
 <g:id>WYLEIU</g:id>
 <g:title>Wylex EIU Cable Gland Kit</g:title>
 <g:description>The Wylex EIU is a cable gland kit for bringing double insulated meter tails into a consumer unit, giving a secure, neat entry. It also gives supplementary insulation and extra support where the tails enter the unit. Key features For double insulated tails 32mm UKCA approved Downloads Technical data sheet (PDF) Installation instructions (PDF) Specifications Knockout 32 mm Cable 16 or 25 mm² double insulated tails and 16 mm² earth Suits Wylex NH, NM and NMX consumer units</g:description>
@@ -12483,19 +12491,6 @@
 <g:brand>Wylex</g:brand>
 <g:gtin>5013601100333</g:gtin>
 <g:mpn>NM1106L</g:mpn>
-</item>
-<item>
-<g:id>WYLNM1406FLEX</g:id>
-<g:title>Wylex NM1406FLEX Wylex NM 14 Way 100A Main Switch 2 Pole Flexible Consumer Unit</g:title>
-<g:description>The Wylex NM1406FLEX is a 14 way steel flexible consumer unit with a 100A double pole main switch, for single phase domestic installs. Key features 14 way 100A double pole main switch Steel, surface mounting 343 x 261 x 121mm IP2XC Good to know 18th Edition compliant. CE and UKCA marked. No SPD fitted. Downloads Technical data sheet (PDF) Installation instructions (PDF) Specifications UKCA Approved Y CE Approved Y 18th Edition Compliant Y Number of Phases Single Depth 121 mm Width 343 mm Height 261 mm Body Material Steel High Integrity No Outgoing Devices Included N RCD s Included N Surge Protection Included No Split Load N Ingress Protection IP2XC Mounting Surface Metered N Door/Lid Type Solid Outgoing Ways 14 Way Pole Configuration Double Pole (2P) Incomer Current Rating 100 A Incomer Type Switch Disconnector Incomer Included Y Installation Type Domestic Current Rating (max) 100 A Product Consumer Unit</g:description>
-<g:link>https://shop.mosselectrical.co.uk/products/wylex-nm1406flex-wylex-nm-14-way-100a-main-switch-2-pole-flexible</g:link>
-<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/WYLNM1406FLEX.jpg</g:image_link>
-<g:price>53.39 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
-<g:condition>new</g:condition>
-<g:brand>Wylex</g:brand>
-<g:gtin>5013601094922</g:gtin>
-<g:mpn>NM1406FLEX</g:mpn>
 </item>
 <item>
 <g:id>WYLNM1406L</g:id>
