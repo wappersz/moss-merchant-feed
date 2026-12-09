@@ -507,6 +507,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Adaptaflex</g:brand>
+<g:gtin>5020963000041</g:gtin>
 <g:mpn>SP20/BL/10</g:mpn>
 </item>
 <item>
@@ -531,6 +532,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Adaptaflex</g:brand>
+<g:gtin>5020963000010</g:gtin>
 <g:mpn>SP20/M20/A</g:mpn>
 </item>
 <item>
@@ -543,6 +545,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Adaptaflex</g:brand>
+<g:gtin>5020963000003</g:gtin>
 <g:mpn>SP20/M20/B</g:mpn>
 </item>
 <item>
@@ -567,7 +570,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Adaptaflex</g:brand>
-<g:identifier_exists>no</g:identifier_exists>
+<g:gtin>5020963000102</g:gtin>
 </item>
 <item>
 <g:id>ADPSP25M25B</g:id>
@@ -579,7 +582,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Adaptaflex</g:brand>
-<g:identifier_exists>no</g:identifier_exists>
+<g:gtin>5020963000089</g:gtin>
 </item>
 <item>
 <g:id>AICE146</g:id>
@@ -1789,6 +1792,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Bussmann</g:brand>
+<g:gtin>5027590493475</g:gtin>
 <g:mpn>C10G20</g:mpn>
 </item>
 <item>
@@ -4707,6 +4711,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Eterna</g:brand>
+<g:gtin>5013845057059</g:gtin>
 <g:mpn>DFHT2KW</g:mpn>
 </item>
 <item>
@@ -4719,6 +4724,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Eterna</g:brand>
+<g:gtin>5013845002769</g:gtin>
 <g:mpn>E12PH2</g:mpn>
 </item>
 <item>
@@ -4755,7 +4761,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Duracell</g:brand>
-<g:identifier_exists>no</g:identifier_exists>
+<g:gtin>5000394149151</g:gtin>
 </item>
 <item>
 <g:id>EXDMN1604</g:id>
@@ -6278,6 +6284,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Hager</g:brand>
+<g:gtin>5015652260042</g:gtin>
 <g:mpn>WMGSDP2/CHD</g:mpn>
 </item>
 <item>
@@ -6986,6 +6993,18 @@
 <g:mpn>A5.9-ES27</g:mpn>
 </item>
 <item>
+<g:id>KOSAIR1400-BLK</g:id>
+<g:title>Kosnic AIR1400-BLK Solar LED Floodlight 1400lm 90° Black</g:title>
+<g:description>The Kosnic Aira AIR1400-BLK is a 15W solar powered LED floodlight in black, giving 1,400 lumens of 3000K warm white light through a 90° beam. It runs from an internal battery charged by a monocrystalline solar panel, with a built-in PIR and daylight sensor, so there is no mains wiring to run. Ideal for gardens, driveways, sheds and outbuildings where a supply is hard to reach. Key Features 15W LED, 1,400 lumens, 93 lm/W 3000K warm white, CRI above 80 90° beam angle Monocrystalline solar panel with internal battery PIR and daylight sensor, 90° / 8m detection Three sensor modes, set with the remote control Solar panel can be fitted up to 2m from the light (extension cable included) Ground spike included IP65, Class III, ABS and polycarbonate housing Suitable for coastal sites Size 232 x 141 x 98mm Good To Know Rated life 104,000 hours (L80B10). Works in temperatures from -10°C to 50°C. 3 year manufacturer's warranty. FAQs Does it need wiring? No. It runs from its own battery, charged by the solar panel. Does it have a sensor? Yes. A PIR sensor with 90° / 8m detection, plus a daylight sensor so it only works after dark. Can the solar panel go somewhere sunnier than the light? Yes. The panel can be fitted up to 2m away using the extension cable supplied. Can it be used near the coast? Yes. Kosnic rate it as suitable for coastal applications. What colour is the light? 3000K warm white. Downloads Datasheet (PDF) Instructions (PDF)</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/kosnic-air1400-blk-solar-led-floodlight-1400lm</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/aira-sq.jpg</g:image_link>
+<g:price>31.18 GBP</g:price>
+<g:availability>in_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Kosnic</g:brand>
+<g:mpn>AIR1400-BLK</g:mpn>
+</item>
+<item>
 <g:id>KOSALD4AG25/SCT</g:id>
 <g:title>Kosnic Alden 4 LED Anti-Glare Panel 600x600, Multi-Lumen, CCT, IP44</g:title>
 <g:description>The Kosnic Alden 4 is a 600 x 600 anti-glare LED backlit panel with switchable lumen output and colour temperature, rated IP44. An easy retrofit for lay-in ceiling grids. Key features 600 x 600mm Anti-glare Multi-lumen and CCT switchable IP44 Flicker-free driver supplied Backlit, wide-angle optics What you need A 600 x 600 ceiling grid, or a suitable surface or suspension kit (check the data sheet) Good to know Fits standard lay-in ceiling grids. FAQs Will it fit my ceiling grid? Yes. It fits standard lay-in ceiling grids. Is the driver included? Yes. A flicker-free driver is supplied. Can I change the brightness or colour? Yes. Both the lumen output and colour temperature are switchable. Is it anti-glare? Yes. It is a backlit anti-glare panel with wide-angle optics. Downloads Datasheet (PDF)</g:description>
@@ -7572,6 +7591,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Kosnic</g:brand>
+<g:gtin>5061034774003</g:gtin>
 <g:mpn>RHIC50-SCT/S</g:mpn>
 </item>
 <item>
@@ -7730,6 +7750,7 @@
 <g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Robus</g:brand>
+<g:gtin>5391370050784</g:gtin>
 <g:mpn>R150LED-01</g:mpn>
 </item>
 <item>
@@ -10803,7 +10824,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Dahua</g:brand>
-<g:identifier_exists>no</g:identifier_exists>
+<g:gtin>5056599123502</g:gtin>
 </item>
 <item>
 <g:id>QVDHI-ARD323-W2</g:id>
@@ -10815,7 +10836,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Dahua</g:brand>
-<g:identifier_exists>no</g:identifier_exists>
+<g:gtin>6923172504746</g:gtin>
 </item>
 <item>
 <g:id>QVRING-J8</g:id>
@@ -10965,6 +10986,7 @@
 <g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Saxby</g:brand>
+<g:gtin>5017588995616</g:gtin>
 <g:mpn>99561</g:mpn>
 </item>
 <item>
@@ -11549,7 +11571,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/vent-axia-372006-circular-connector-100mm</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/VEN372006BDW.webp</g:image_link>
 <g:price>1.45 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Vent-Axia</g:brand>
 <g:gtin>5015135011574</g:gtin>
