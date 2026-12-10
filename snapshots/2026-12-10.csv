@@ -69,7 +69,7 @@ ALLAB/MSC,11.50,InStock,All LED,ALL LED AB/MSC Q-Nex 2-in-1 Microwave and Corrid
 ALLABAR/EM/ST,28.43,InStock,All LED,ALL LED ABAR/EM/ST Q-Nex 3 Hour Self Test Emergency Pack for Barracuda Battens
 ALLABAR/XT4FT/CCT,27.55,InStock,All LED,ALL LED ABAR/XT4FT/CCT Barracuda Extreme 4ft LED Batten 33W IP66 IK10 CCT Selectable
 ALLACL240SN/CCT,9.29,InStock,All LED,ALL LED ACL240SN/CCT Swift CCT 2.3W 240V Under Cabinet Light Satin Nickel
-ALLACL240WH/CCT,9.29,OutOfStock,All LED,ALL LED ACL240WH/CCT Swift CCT 2.3W 240V Under Cabinet Light Polar White
+ALLACL240WH/CCT,9.29,InStock,All LED,ALL LED ACL240WH/CCT Swift CCT 2.3W 240V Under Cabinet Light Polar White
 ALLADIM/150W,9.84,InStock,All LED,ALL LED ADIM/150W (ADIM150) 150W Universal 2 Way LED Dimmer Module
 ALLADIM150/GRID/WH,24.59,InStock,All LED,ALL LED ADIM150/GRID/WH 150W Programmable 2 Way LED Grid Dimmer & Adaptor Plates
 ALLADRCV24100,22.21,InStock,All LED,ALL LED ADRCV24100 Drive24 100W 24V DC Constant Voltage LED Drivers
@@ -370,7 +370,7 @@ DLISAFE/D50,21.29,InStock,D-Line,D Line DLISAFE/50 D-Line Safe-D Fire Rated Clip
 EARTHROD,3.58,InStock,Deligo,Earth Rod Copper 3/8 Inch 4ft ER3/8
 EARTHROD5/8,7.28,InStock,Deligo,Earth Rod Copper 5/8 Inch 4ft ER58
 EARTHRODCLAMP,2.51,InStock,Deligo,Deligo ERC3/8 Brass Machined Earth Rod Clamp 3/8 inch
-EHDH9W001,98.06,OutOfStock,Velair,Velair EHDH9W001 Hydra 9 High Speed Hand Dryer White
+EHDH9W001,98.06,InStock,Velair,Velair EHDH9W001 Hydra 9 High Speed Hand Dryer White
 ETRDFHT2KW,35.63,InStock,Eterna,Eterna DFHT2KW 2kW Adjustable Downflow Heater
 ETRE12PH2,78.05,InStock,Eterna,Eterna Plinth E12PH2 2KW Fan Heater with RF Thermostat and Remote
 EURMEC4M,21.85,InStock,Europa,MEC4M 4 Module Enclosure C/W Lid Metal
@@ -419,7 +419,7 @@ GW44206,3.49,InStock,Gewiss,Gewiss GW44206 150mm x 110mm x 70mm IP56 Enclosure
 GW44207,6.84,InStock,Gewiss,Gewiss GW44207 190mm x 140mm x 70mm IP56 Enclosure
 GW44208,10.64,InStock,Gewiss,Gewiss GW44208 240mm x 190mm x 90mm IP56 Enclosure
 GW44209,20.14,InStock,Gewiss,Gewiss GW44209 300mm x 220mm x 120mm IP56 Enclosure
-GW66004,28.38,OutOfStock,Gewiss,Gewiss GW66004 16A 2P+E 230V Interlock Switched Socket
+GW66004,28.38,InStock,Gewiss,Gewiss GW66004 16A 2P+E 230V Interlock Switched Socket
 GW66009,33.86,InStock,Gewiss,Gewiss GW66009 16A 3P+N+E 400V Interlock Switched Socket
 GW66015,32.64,InStock,Gewiss,Gewiss GW66015 32A 2P+E 230V Interlock Switched Socket
 GW66020,39.08,InStock,Gewiss,Gewiss GW66020 32A 3P+N+E 400V Interlock Switched Socket
@@ -484,7 +484,7 @@ HAGWMCC50,10.26,InStock,Hager,Hager Sollysta WMCC50 45A Cooker Control Unit Whit
 HAGWMCS12,4.24,InStock,Hager,Hager Sollysta WMCS12 6A 2 Way Ceiling Pull Switch White
 HAGWMCS50N,10.33,InStock,Hager,Hager Sollysta WMCS50N 50A DP Ceiling Switch with LED Indicator White
 HAGWMDP50N,7.63,InStock,Hager,Hager Sollysta WMDP50N 50A DP 1 Gang Switch with Neon White
-HAGWMDP84,3.97,OutOfStock,Hager,Hager Sollysta WMDP84 20A DP Switch White
+HAGWMDP84,3.97,InStock,Hager,Hager Sollysta WMDP84 20A DP Switch White
 HAGWMDP84N,5.89,InStock,Hager,Hager Sollysta WMDP84N 20A DP Switch with Neon White
 HAGWMGB1,1.34,InStock,Hager,Hager WMGB1 Sollysta Grid Blank Module White
 HAGWMGF1,1.02,InStock,Hager,Hager WMGF1 Sollysta 1 Gang Metal Grid Frame
