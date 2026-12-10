@@ -272,7 +272,7 @@ DET1169,43.22,InStock,Deta,Deta 1169 Carbon Monoxide Alarm 240V with 9V Replacea
 DET4821W,2.56,InStock,Deta,Deta 4821W 100mm Gravity Grille White
 DET4822W,2.40,InStock,Deta,Deta 4822W 100mm Fixed Grille White
 DET4881W,4.67,InStock,Deta,Deta 4881W 150mm Gravity Grille White
-DETC3504,15.34,OutOfStock,Deta,Deta C3504 Door Bell Chime and Push with White & Black Covers
+DETC3504,15.34,InStock,Deta,Deta C3504 Door Bell Chime and Push with White & Black Covers
 DETC3506CH,10.07,InStock,Deta,Deta C3506CH Chrome Bell Push
 DETDB171,5.23,InStock,Deta,Deta DB171 6 & 8 Gang Flush Back Box
 DETDB184,13.76,InStock,Deta,Deta DB184 Media Plate 40mm Flush Metal Back Box
@@ -452,7 +452,7 @@ HAGJK104BG,128.50,InStock,Hager,Hager JK104BG 125A 4 Way TPN Board Glazed Door
 HAGJK106BG,142.88,InStock,Hager,Hager JK106BG 125A 6 Way TPN Board Glazed Door
 HAGJK108BG,160.79,InStock,Hager,Hager JK108BG 125A 8 Way TPN Board Glazed Door
 HAGJK11003S,37.78,InStock,Hager,Hager JK11003S 100A 3 Pole JK1 Switch Incomer Kit
-HAGJK112BG,207.05,OutOfStock,Hager,Hager JK112BG 125A 12 Way TPN Board Glazed Door
+HAGJK112BG,207.05,InStock,Hager,Hager JK112BG 125A 12 Way TPN Board Glazed Door
 HAGJK222PK,16.01,InStock,Hager,Hager JK222PK JK1/JK2 Door Lock Kit
 HAGMT106,2.65,OutOfStock,Hager,Hager MTN106 6A MCB SP 6kA B 6A 1M
 HAGMT110,2.58,OutOfStock,Hager,Hager MTN110 10A MCB SP 6kA B 10A 1M
@@ -616,7 +616,7 @@ KOSTARS/W/BLK,61.61,InStock,Kosnic,Kosnic TARS-W-BLK Tarkine Solar Wall Light Bl
 KOSTARS/W/GRY,61.61,InStock,Kosnic,Kosnic TARS-W-GRY Tarkine Solar Wall Light Grey 250lm 4000K 4.5W IP65
 KOSUEM04/ST,36.04,InStock,Kosnic,Kosnic UEM04/ST 4W Universal Emergency Module Pro Self Test
 LEDR100LED01,27.95,InStock,Robus,Robus R100LED-01 10W LED Golf Bulkhead White 4000K
-LEDR150LED/01,32.47,OutOfStock,Robus,Robus R150LED-01 15W LED Golf Bulkhead White 4000K
+LEDR150LED/01,32.47,InStock,Robus,Robus R150LED-01 15W LED Golf Bulkhead White 4000K
 LEDR8MLED/01,20.23,InStock,Robus,Robus R8MLED-01 LED Bulkhead 3hr 2.6w
 LEDRHKM01540/01,57.74,InStock,Robus,Robus RHKM01540-01 Hawk LED 15W Bulkhead
 LIVWS18/32,3.16,InStock,Live Electrical,Live WS18/32 Live 32A Fuse Holder
@@ -629,12 +629,12 @@ MG1776111,17.63,InStock,Unicrimp,Unicrimp QTT3 Trade Tub Metal Self Drive Plugs 
 MG1776112,11.48,InStock,Unicrimp,Unicrimp QTT4 1mm & 2.5mm T&E Cable Clips (Tub of 800)
 MK5906S,2.57,InStock,MK Electric,MK 5906S MCB 6A SP Type B
 MK5916S,2.57,InStock,MK Electric,MK 5916S MCB 16A SP Type B
-MK9000,6.83,OutOfStock,MK Electric,MK K9000YEL Plug 2P+E 16A 110v
+MK9000,6.83,InStock,MK Electric,MK K9000YEL Plug 2P+E 16A 110v
 MK9001,6.83,InStock,MK Electric,MK K9001BLU Plug 2P+E 16A 240v
 MK9015,14.30,InStock,MK Electric,MK K9015RED Plug 3P+N+E 16A 415v
 MK9033,16.19,InStock,MK Electric,MK K9033BLU Plug 2P+E 32A 240v
 MK9045,18.61,InStock,MK Electric,MK K9045RED Plug 3P+N+E 32A 415v
-MK9100,9.55,OutOfStock,MK Electric,MK K9100YEL Connector 2P+E 16A 110v
+MK9100,9.55,InStock,MK Electric,MK K9100YEL Connector 2P+E 16A 110v
 MK9101,10.44,InStock,MK Electric,MK K9101BLU Connector 2P+E 16A 240v
 MK9201,12.10,InStock,MK Electric,MK K9201BLU Socket 2P+E Angled 16A 240v
 MK9233,19.19,InStock,MK Electric,MK K9233BLU Socket 2P+E Angled 32A 240v
@@ -666,7 +666,7 @@ MKK3591,9.02,InStock,MK Electric,MK K3591ALM Metalclad Plus 10A 1 Gang 2 Way Lig
 MKK3592,15.52,InStock,MK Electric,MK Metalclad Plus 10A 2 Gang 2 Way Light Switch K3592ALM
 MKK3593,21.48,OutOfStock,MK Electric,MK K3593ALM Metalclad Plus 10A 3 Gang 2 Way Light Switch
 MKK3631,1.30,InStock,MK Electric,MK K3631 Grid Plus 1 Gang Grid Front Plate White
-MKK3631GRA,3.16,InStock,MK Electric,MK K3631GRA Grid Plus 1 Gang Grid Front Plate Graphite
+MKK3631GRA,3.16,OutOfStock,MK Electric,MK K3631GRA Grid Plus 1 Gang Grid Front Plate Graphite
 MKK3632,1.30,InStock,MK Electric,MK K3632 Grid Plus 2 Gang Grid Front Plate White
 MKK3632GRA,3.16,InStock,MK Electric,MK K3632GRA Grid Plus 2 Gang Grid Front Plate Graphite
 MKK3633,3.16,InStock,MK Electric,MK K3633 Grid Plus 3 Gang Grid Front Plate White
@@ -705,7 +705,7 @@ MKK8895,8.60,OutOfStock,MK Electric,MK K8895 9 & 12 Gang Metal Box with Knockout
 MKK899,3.04,InStock,MK Electric,MK K899 1 Gang 38mm Metal Box with Knockouts
 MKK932,14.33,InStock,MK Electric,MK K932 Metalclad Plus 13A DP Switch Fused Spur with Flex Outlet
 MKK942,13.26,InStock,MK Electric,MK K942 Metalclad 13A DP Switched Fused Spur with Back Box
-MKK954,11.20,InStock,MK Electric,MK K954 Metalclad 13A DP Unswitched Fused Spur with Back Box
+MKK954,11.20,OutOfStock,MK Electric,MK K954 Metalclad 13A DP Unswitched Fused Spur with Back Box
 MKVP121,1.69,InStock,MK Electric,MK VP121 1 Gang 45mm Box
 MKVP122,2.10,InStock,MK Electric,MK VP122 2 Gang 45mm Box
 MKVP131,1.94,InStock,MK Electric,MK VP131 1 Gang Box
