@@ -133,7 +133,7 @@ ASH624SEL2126,3.16,InStock,Hager,Hager 624SEL212/6 150mm 6 Inch BC Ceiling Penda
 ASHJ201,1.42,InStock,Hager,Hager J201 20 Amp 4 Terminal Small Junction Box
 ASHJ401,2.15,InStock,Hager,Hager J401 30 Amp 3 Terminal Junction Box
 ASHJ501,2.20,InStock,Hager,Hager J501 16A 4 Terminal Downlighter Junction Box
-ASHJ803,5.42,OutOfStock,Hager,Hager J803 32A 3 Terminal Maintenance Free Junction Box
+ASHJ803,5.42,InStock,Hager,Hager J803 32A 3 Terminal Maintenance Free Junction Box
 ASHJ804,6.66,InStock,Hager,Hager J804 20A 4 Terminal Maintenance Free Junction Box
 ASHRL602,0.95,InStock,Hager,Hager RL602 Ceiling Rose Halo
 ASHSEL96T,5.30,InStock,Hager,Hager ASHSEL96T BC Battenholder
@@ -470,7 +470,7 @@ HAGNB140,8.90,InStock,Hager,Hager NBN140A MCB 1P 10kA/15kA B 40A 1M
 HAGNC106,8.82,OutOfStock,Hager,Hager NCN106A MCB 1P 10kA/15kA C 6A 1M
 HAGNC110,8.65,InStock,Hager,Hager NCN110A MCB 1P 10kA C 10A 1M
 HAGNC116,8.65,InStock,Hager,Hager NCN116A MCB 1P 10kA/15kA C 16A 1M
-HAGNC120,8.65,InStock,Hager,Hager NCN120A MCB 1P 10kA/15kA C 20A 1M
+HAGNC120,8.65,OutOfStock,Hager,Hager NCN120A MCB 1P 10kA/15kA C 20A 1M
 HAGNC132,8.65,InStock,Hager,Hager NCN132A MCB 1P 10kA/15kA C 32A 1M
 HAGNC316,35.53,InStock,Hager,Hager NCN316A MCB 3P 10kA/15kA C 16A 3M
 HAGNC320,35.53,InStock,Hager,Hager NCN320A MCB 3P 10kA C 20A 3M
@@ -649,7 +649,7 @@ MKK2746GRA,8.30,InStock,MK Electric,MK K2746GRA Logic Plus 13A DP 2 Gang Switche
 MKK2747,4.82,InStock,MK Electric,MK K2747 Logic Plus 13A DP 2 Gang Switched Socket White
 MKK2757,3.13,InStock,MK Electric,MK K2757 Logic Plus 13A DP 1 Gang Switched Socket White
 MKK2757D1,6.85,InStock,MK Electric,MK K2757D1 Logic Plus 13A DP 1 Gang Switched Socket with Red Rocker White
-MKK2757GRA,3.97,OutOfStock,MK Electric,MK K2757GRA Logic Plus 13A DP 1 Gang Switched Socket with White Rocker Graphite
+MKK2757GRA,3.97,InStock,MK Electric,MK K2757GRA Logic Plus 13A DP 1 Gang Switched Socket with White Rocker Graphite
 MKK2766,29.06,InStock,MK Electric,MK K2766 Logic Plus 13A 2 Gang Switched Socket with Type A & C USB Outlet White
 MKK2766GRA,29.06,InStock,MK Electric,MK K2766GRA Logic Plus 13A 2 Gang Switched Socket with Type A & C USB Outlet Graphite
 MKK2946,18.24,InStock,MK Electric,MK K2946ALM Metalclad Plus 13A DP 2 Gang Socket
@@ -866,7 +866,7 @@ ROCCR64AX,5.89,InStock,Hager,Hager Klik CR64AX 6A 4 Pin Plug In Ceiling Rose
 ROCCR64AX/2,8.69,InStock,Hager,Hager Klik CR64AX/2.0 6A 4 Pin Plug In Ceiling Rose c/w 4 Core 0.75mm 2m PVC Lead
 ROCPCR2000,4.08,InStock,Hager,Hager Klik PCR2000 Ceiling Rose Plug In 3 Pin
 ROCPCR2000/2,6.36,InStock,Hager,Hager Klik PCR2000/2.0 Ceiling Rose 3 Pin 6A c/w 3 Core 0.75mm 2m PVC Lead
-ROCPCR2000/3,8.21,OutOfStock,Hager,Hager Klik PCR2000/3.0 Ceiling Rose 3 Pin 6A c/w 3 Core 0.75mm 3m PVC Lead
+ROCPCR2000/3,8.21,InStock,Hager,Hager Klik PCR2000/3.0 Ceiling Rose 3 Pin 6A c/w 3 Core 0.75mm 3m PVC Lead
 S04.0X160,3.66,InStock,Armeg,Armeg S04.0X160 4mm x 160mm SDS Bit
 S05.5X160,2.62,InStock,Armeg,Armeg S05.5X160 5.5mm x 160mm SDS Bit
 S06.0X160,2.65,InStock,Armeg,Armeg S06.0X160 6mm x 160mm SDS Bit
