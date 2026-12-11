@@ -540,7 +540,7 @@ HYFLEX10,1.06,InStock,Deligo,SPU10 PU Gloves Black Size 10
 HYFLEX9,1.06,InStock,Deligo,SPU9 PU Gloves Black Size 9
 KOMCT10-10,3.57,InStock,Termination Technology,CT10-10 10mm Copper Lug 10mm Hole
 KOMCT10-8,2.50,InStock,Termination Technology,CT10-8 10mm Copper Lug 8mm Hole
-KOMCT16-6,3.29,InStock,Termination Technology,CT16-6 16mm Copper Lug 6mm Hole
+KOMCT16-6,3.29,OutOfStock,Termination Technology,CT16-6 16mm Copper Lug 6mm Hole
 KOMCT16-8,3.57,InStock,Termination Technology,CT16-8 16mm Copper Lug 8mm Hole
 KOMIR6-6.5,9.40,InStock,Termination Technology,IR6-6.5 Yellow Ring Lug Terminal 6.5mm Hole (PK100)
 KOMIR6-8.5,9.40,InStock,Termination Technology,IR6-8.5 Yellow Ring Lug Terminal 8.5mm Hole (PK100)
@@ -589,7 +589,7 @@ KOSOCA/BLK,23.24,InStock,Kosnic,Kosnic OCA-BLK Ocala Up/ Down Wall Light GU10
 KOSOCAD/BLK,18.48,InStock,Kosnic,Kosnic OCAD-BLK Ocala Down Only Wall Light GU10
 KOSORD03/WHT/SST,35.47,InStock,Kosnic,"Kosnic ORD03-WHT/SST Orda II Twin Spot, Manual/Self-Test"
 KOSOSS318-SCT,11.09,InStock,Kosnic,"Kosnic OSS318-SCT Ossa III 9w/12w/18w wattage and CCT switchable, white trim"
-KOSRE05/GUF30,0.86,InStock,Kosnic,Kosnic RE05-GUF30 Reon 5W GU10 60° 3000K
+KOSRE05/GUF30,0.86,OutOfStock,Kosnic,Kosnic RE05-GUF30 Reon 5W GU10 60° 3000K
 KOSRE05/GUF40,0.86,InStock,Kosnic,Kosnic RE05-GUF40 Reon 5W GU10 60° 4000K
 KOSRE05D/GUF30,1.42,InStock,Kosnic,Kosnic RE05D-GUF30 Dimmable Reon 5W GU10 60° 3000K
 KOSRE05D/GUF40,1.42,InStock,Kosnic,Kosnic RE05D-GUF40 Dimmable Reon 5W GU10 60° 4000K
