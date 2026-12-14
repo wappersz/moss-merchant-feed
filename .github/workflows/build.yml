@@ -23,6 +23,6 @@ jobs:
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add feed.xml snapshots/
+          git add feed.xml chatgpt-feed.csv snapshots/
           git diff --cached --quiet || git commit -m "Feed update $(date -u +%F)"
           git pull --rebase && git push

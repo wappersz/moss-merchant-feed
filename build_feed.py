@@ -173,6 +173,7 @@ def items_from(products, barcodes):
                 "brand": (pr.get("vendor") or "").strip() if (pr.get("vendor") or "").strip() not in ("", "Moss Electrical") else brand_for(name),
                 "mpn": find_mpn(code, name),
                 "barcode": barcodes.get(code, ""),
+                "group": str(pr["id"]) if multi else "",
             }
 
 
@@ -290,11 +291,55 @@ def main():
     in_stock = sum(1 for p in items if p["availability"] == "InStock")
     print(f"feed.xml: {len(items)} items ({in_stock} in stock), {skipped} skipped", file=sys.stderr)
 
+    write_chatgpt_feed(items)
+    print(f"chatgpt-feed.csv: {len(items)} items", file=sys.stderr)
+
     if not limit:
         try:
             write_snapshot(items)
         except Exception as e:  # history is a nice-to-have; never let it block the feed
             print(f"snapshot failed: {e}", file=sys.stderr)
+
+
+CHATGPT_FIELDS = ["item_id", "title", "description", "url", "brand", "seller_name", "seller_url",
+                  "image_url", "availability", "price", "condition", "gtin", "mpn", "group_id",
+                  "listing_has_variations", "return_policy", "target_countries", "store_country"]
+
+
+def chatgpt_row(p):
+    """One row of the ChatGPT (OpenAI) product feed. Same data as the Google feed, OpenAI column names."""
+    brand = (TITLES.get(p["id"], {}).get("brand") or "").strip() or p["brand"]
+    gtin = GTINS.get(p["id"]) or (p.get("barcode") if re.fullmatch(r"\d{8}|\d{12,14}", p.get("barcode") or "") else "")
+    if gtin and LOOSE_SALE.search(p["title"]):
+        gtin = ""
+    return {
+        "item_id": p["id"],
+        "title": (TITLES.get(p["id"], {}).get("title") or p["title"])[:150],
+        "description": p["description"][:5000],
+        "url": p["link"],
+        "brand": brand,
+        "seller_name": "Moss Electrical",
+        "seller_url": BASE + "/",
+        "image_url": p["image"] + "?format=jpg",  # OpenAI wants JPEG/PNG; Shopify CDN converts the webp
+        "availability": "in_stock" if p["availability"] == "InStock" else "out_of_stock",
+        "price": f"{float(p['price']):.2f} GBP",
+        "condition": "new",
+        "gtin": gtin or "",
+        "mpn": p["mpn"] if brand and p.get("mpn") else "",
+        "group_id": p.get("group", ""),
+        "listing_has_variations": "true" if p.get("group") else "",
+        "return_policy": BASE + "/pages/returns",
+        "target_countries": '["GB"]',
+        "store_country": "GB",
+    }
+
+
+def write_chatgpt_feed(items):
+    with open("chatgpt-feed.csv", "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=CHATGPT_FIELDS)
+        w.writeheader()
+        for p in items:
+            w.writerow(chatgpt_row(p))
 
 
 SNAPSHOT_DIR = "snapshots"
