@@ -1709,7 +1709,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/fumagalli-marta-90-coastal-ip55-3-5w-cct-led-down-wall-light-black</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/ASB1A4_000_AX_U1K.jpg</g:image_link>
 <g:price>26.77 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Fumagalli</g:brand>
 <g:gtin>8031874226038</g:gtin>
@@ -1721,7 +1721,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/fumagalli-marta-90-coastal-ip55-6w-cct-led-up-down-wall-light-black</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/ASB2A4_000_AX_U2K.jpg</g:image_link>
 <g:price>40.45 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Fumagalli</g:brand>
 <g:gtin>8031874226052</g:gtin>
@@ -2541,6 +2541,18 @@
 <g:brand>Click</g:brand>
 <g:gtin>5055112819885</g:gtin>
 <g:mpn>CMA013</g:mpn>
+</item>
+<item>
+<g:id>CLKCMA019</g:id>
+<g:title>Click 10A 4 Gang 2 Way Light Switch White CMA019</g:title>
+<g:description>The Click Mode CMA019 is a 10A 4 gang 2 way light switch in slim white moulded, for running four lighting circuits from one plate, such as a kitchen or open-plan room with several sets of lights. Key features 10AX, 4 gang, 2 way (also works as 1 way) Slim 9.5mm plate Fits a double back box, 25mm minimum depth Terminals take 4 x 1.5mm² or 2 x 2.5mm² solid cable Polar white, antimicrobial plate Good to know To BS EN 60669-1. Part of the Click Mode white moulded range, with a 25 year warranty. Specifications Gangs 4 Gang Ways 2 Way Current Rating 10 AX Voltage 250 V AC Plate size 146 x 86 x 9.5 mm Minimum box depth 25 mm Fixing centres 120.6 mm IP rating IP20 Standards BS EN 60669-1 Warranty 25 Years Downloads Datasheet (PDF)</g:description>
+<g:link>https://shop.mosselectrical.co.uk/products/click-10a-4-gang-2-way-light-switch-white-cma019</g:link>
+<g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/CLKCMA019.png</g:image_link>
+<g:price>4.06 GBP</g:price>
+<g:availability>out_of_stock</g:availability>
+<g:condition>new</g:condition>
+<g:brand>Click</g:brand>
+<g:mpn>CMA019</g:mpn>
 </item>
 <item>
 <g:id>CLKCMA020</g:id>

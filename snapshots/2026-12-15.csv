@@ -136,8 +136,8 @@ APPSB629,0.64,InStock,Appleby,Appleby SB629 Appleby 2 Gang 35mm Dry Lining Box
 APPSB631,0.94,InStock,Appleby,Appleby SB631 Appleby 2 Gang 47mm Dry Lining Box
 APPSB632,0.70,InStock,Appleby,Appleby SB632 Appleby 1 Gang 47mm Dry Lining Box
 APPSB639,0.67,InStock,Appleby,Appleby SB639 1 Gang 35mm Circular Dry Lining Box
-ASB1A4/000/AX/U1K,26.77,OutOfStock,Fumagalli,Fumagalli Marta 90 Coastal IP55 3.5w CCT LED Down Wall Light in Black
-ASB2A4/000/AX/U2K,40.45,OutOfStock,Fumagalli,Fumagalli Marta 90 Coastal IP55 6w CCT LED Up and Down Wall Light in Black
+ASB1A4/000/AX/U1K,26.77,InStock,Fumagalli,Fumagalli Marta 90 Coastal IP55 3.5w CCT LED Down Wall Light in Black
+ASB2A4/000/AX/U2K,40.45,InStock,Fumagalli,Fumagalli Marta 90 Coastal IP55 6w CCT LED Up and Down Wall Light in Black
 ASB2V3/000/AY/B1K,42.19,InStock,Fumagalli,Fumagalli Maddi 2 Coastal IP66 9W/15W GX53 LED CCT Oval Eyelid Bulkhead Wall Light in Black
 ASDAB/BP4LED600,39.74,InStock,ASD Lighting,ASD Lighting AB/BP4LED600 8W LED Anti-Vandal Bulkhead Black Prismatic 4000K
 ASDAB/BP4LED600P,65.66,InStock,ASD Lighting,ASD Lighting AB/BP4LED600P LED Anti-Vandal Bulkhead with PIR Black Prismatic 4000K
@@ -203,6 +203,7 @@ CLEAT9,0.16,InStock,Termination Technology,CC9 Cable Cleat No. 9
 CLKCMA011,0.97,InStock,Click,Click 10A 1 Gang 2 Way Light Switch White CMA011
 CLKCMA012,1.54,InStock,Click,Click 10A 2 Gang 2 Way Light Switch White CMA012
 CLKCMA013,1.98,InStock,Click,Click 10A 3 Gang 2 Way Light Switch White CMA013
+CLKCMA019,4.06,OutOfStock,Click,Click 10A 4 Gang 2 Way Light Switch White CMA019
 CLKCMA020,3.05,InStock,Click,Click 10A Fan Isolator White CMA020
 CLKCMA025,1.97,InStock,Click,Click 10A 1 Gang Intermediate Light Switch White CMA025
 CLKCMA030,1.84,InStock,Click,Click 13A 1 Gang Unswitched Socket White CMA030
