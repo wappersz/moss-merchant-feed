@@ -46,13 +46,13 @@ ADPSP20M20B,57.00,InStock,Adaptaflex,Adaptaflex SP20/M20/B 20mm Connector Swivel
 ADPSP25/BL/25,181.25,InStock,Adaptaflex,Adaptaflex SP25/BL/25 25mm Black PVC Coated Metal Flexible Conduit (25mtr)
 ADPSP25M25A,71.50,InStock,Adaptaflex,Adaptaflex SP25/M20/A 25mm Connector Gland M25 (Pack of 10)
 ADPSP25M25B,90.00,InStock,Adaptaflex,Adaptaflex SP25/M20/B 25mm Connector Swivel Gland M25 (Pack of 10)
-AICE146,23.17,InStock,Aico,Aico Ei146E Optical Smoke Alarm with Battery Back Up
+AICE146,22.75,InStock,Aico,Aico Ei146E Optical Smoke Alarm with Battery Back Up
 AICEI1000G,220.24,InStock,Aico,Aico Ei1000G SmartLINK HomeLINK Gateway
 AICEI1020,116.68,InStock,Aico,Aico Ei1020 Environmental Sensor
 AICEI1025,152.57,InStock,Aico,"Aico Ei1025 Temperature, Humidity and CO2 Environmental Sensor"
 AICEI128RBU,45.08,InStock,Aico,Aico Ei128RBU Hard Wired Relay Module with Rechargeable Battery Back-Up
 AICEI129,29.10,InStock,Aico,Aico Ei129 Switched Input Module
-AICEI144,32.62,InStock,Aico,Aico Ei144 230V Heat Alarm with Alkaline Battery Back Up
+AICEI144,32.35,InStock,Aico,Aico Ei144 230V Heat Alarm with Alkaline Battery Back Up
 AICEI1529RC,31.07,InStock,Aico,Aico Ei1529RC 230V Hard Wired Alarm Control Switch
 AICEI208,19.97,InStock,Aico,Aico Ei208 Carbon Monoxide Alarm with Lithium Battery
 AICEI3000MRF,49.14,InStock,Aico,Aico Ei3000MRF Smartlink Module
@@ -74,7 +74,7 @@ ALLABAR/XT4FT/CCT,27.55,InStock,All LED,ALL LED ABAR/XT4FT/CCT Barracuda Extreme
 ALLACL240SN/CCT,9.29,InStock,All LED,ALL LED ACL240SN/CCT Swift CCT 2.3W 240V Under Cabinet Light Satin Nickel
 ALLACL240WH/CCT,9.29,InStock,All LED,ALL LED ACL240WH/CCT Swift CCT 2.3W 240V Under Cabinet Light Polar White
 ALLADIM/150W,9.84,InStock,All LED,ALL LED ADIM/150W (ADIM150) 150W Universal 2 Way LED Dimmer Module
-ALLADIM150/GRID/WH,24.59,InStock,All LED,ALL LED ADIM150/GRID/WH 150W Programmable 2 Way LED Grid Dimmer & Adaptor Plates
+ALLADIM150/GRID/WH,23.28,InStock,All LED,ALL LED ADIM150/GRID/WH 150W Programmable 2 Way LED Grid Dimmer & Adaptor Plates
 ALLADRCV24100,22.21,InStock,All LED,ALL LED ADRCV24100 Drive24 100W 24V DC Constant Voltage LED Drivers
 ALLADRCV24100TD,55.68,InStock,All LED,ALL LED ADRCV24100TD Drive24TD 100W 24V DC Triac Dimmable LED Driver
 ALLADRCV2415,6.18,InStock,All LED,ALL LED ADRCV2415 Drive24 15W 24V DC Constant Voltage LED Drivers
@@ -435,7 +435,7 @@ GRELBAR/GL4612LU,47.65,InStock,Green Lighting,Green Lighting GL4612LU SS P-LUX C
 GW40101,19.18,InStock,Gewiss,Gewiss GW40101 Surface Mounted IP65 Enclosure 143x210x100mm
 GW44204,2.27,InStock,Gewiss,Gewiss GW44204 100mm x 100mm x 50mm IP56 Enclosure
 GW44206,3.49,InStock,Gewiss,Gewiss GW44206 150mm x 110mm x 70mm IP56 Enclosure
-GW44207,6.84,InStock,Gewiss,Gewiss GW44207 190mm x 140mm x 70mm IP56 Enclosure
+GW44207,6.58,InStock,Gewiss,Gewiss GW44207 190mm x 140mm x 70mm IP56 Enclosure
 GW44208,10.64,InStock,Gewiss,Gewiss GW44208 240mm x 190mm x 90mm IP56 Enclosure
 GW44209,20.14,InStock,Gewiss,Gewiss GW44209 300mm x 220mm x 120mm IP56 Enclosure
 GW66004,28.38,InStock,Gewiss,Gewiss GW66004 16A 2P+E 230V Interlock Switched Socket
@@ -474,7 +474,7 @@ HAGJK108BG,160.79,InStock,Hager,Hager JK108BG 125A 8 Way TPN Board Glazed Door
 HAGJK11003S,37.78,InStock,Hager,Hager JK11003S 100A 3 Pole JK1 Switch Incomer Kit
 HAGJK112BG,207.05,InStock,Hager,Hager JK112BG 125A 12 Way TPN Board Glazed Door
 HAGJK222PK,16.01,InStock,Hager,Hager JK222PK JK1/JK2 Door Lock Kit
-HAGMT106,2.65,OutOfStock,Hager,Hager MTN106 6A MCB SP 6kA B 6A 1M
+HAGMT106,2.65,InStock,Hager,Hager MTN106 6A MCB SP 6kA B 6A 1M
 HAGMT110,2.58,OutOfStock,Hager,Hager MTN110 10A MCB SP 6kA B 10A 1M
 HAGMT116,2.58,InStock,Hager,Hager MTN116 16A MCB SP 6kA B 16A 1M
 HAGMT120,2.58,InStock,Hager,Hager MTN120 20A MCB SP 6kA B 20A 1M
@@ -541,7 +541,7 @@ HAGWMS81,2.27,InStock,Hager,Hager Sollysta WMS81 13A 1 Gang Unswitched Socket Wh
 HAGWMSO100,22.10,InStock,Hager,Hager Sollysta WMSO100 115/230V Dual Voltage Shaver Socket White
 HAGWMSS81,2.41,InStock,Hager,Hager Sollysta WMSS81 13A DP 1 Gang Switched Socket White
 HAGWMSS82,2.24,InStock,Hager,Hager Sollysta WMSS82 13A DP 2 Gang Switched Socket White
-HAGWMSS82USBAC,20.26,InStock,Hager,Hager Sollysta WMSS82-USBAC 13A 2 Gang Switched Socket with USB A/C White
+HAGWMSS82USBAC,19.79,InStock,Hager,Hager Sollysta WMSS82-USBAC 13A 2 Gang Switched Socket with USB A/C White
 HAGWMSS82USBCC,25.14,InStock,Hager,Hager Sollysta WMSS82-USBCC 13A 2 Gang Switched Socket with USB C/C White
 HAGWMSSU83,4.26,InStock,Hager,Hager Sollysta WMSSU83 13A DP Switched Fused Spur White
 HAGWMSSU83/BO,7.80,InStock,Hager,"Hager Sollysta WMSSU83/BO 13A Switched Fused Spur ""Boiler"" White"
@@ -639,7 +639,7 @@ KOSTARS/T/GRY,74.66,InStock,Kosnic,Kosnic TARS-T-GRY Tarkine Solar 800mm Diecast
 KOSTARS/W/BLK,61.61,InStock,Kosnic,Kosnic TARS-W-BLK Tarkine Solar Wall Light Black 250lm 4000K 4.5W IP65
 KOSTARS/W/GRY,61.61,InStock,Kosnic,Kosnic TARS-W-GRY Tarkine Solar Wall Light Grey 250lm 4000K 4.5W IP65
 KOSUEM04/ST,36.04,InStock,Kosnic,Kosnic UEM04/ST 4W Universal Emergency Module Pro Self Test
-LEDR100LED01,27.95,InStock,Robus,Robus R100LED-01 10W LED Golf Bulkhead White 4000K
+LEDR100LED01,24.72,InStock,Robus,Robus R100LED-01 10W LED Golf Bulkhead White 4000K
 LEDR150LED/01,32.47,InStock,Robus,Robus R150LED-01 15W LED Golf Bulkhead White 4000K
 LEDR8MLED/01,20.23,InStock,Robus,Robus R8MLED-01 LED Bulkhead 3hr 2.6w
 LEDRHKM01540/01,57.74,InStock,Robus,Robus RHKM01540-01 Hawk LED 15W Bulkhead
@@ -808,11 +808,11 @@ MTMSSB93,3.06,InStock,Marshall Tufflex,Marshall Tufflex MSSB93 1 Gang 32mm Round
 MTMSSB94,5.34,InStock,Marshall Tufflex,Marshall Tufflex MSSB94 2 Gang 32mm Round Corners Surface Box
 MTTA2,0.66,InStock,Marshall Tufflex,Marshall Tufflex TA2WH 25mm x 16mm Mini Trunking Adaptor White for MMT2
 MTTA3,0.86,InStock,Marshall Tufflex,Marshall Tufflex TA3WH 38mm x 16mm Mini Trunking Adaptor White for MMT3
-MTTCR2,4.32,InStock,Marshall Tufflex,Marshall Tufflex TCR2 Mini Trunking Ceiling Rose Adaptor White
+MTTCR2,2.59,InStock,Marshall Tufflex,Marshall Tufflex TCR2 Mini Trunking Ceiling Rose Adaptor White
 MTTEB2,1.31,InStock,Marshall Tufflex,Marshall Tufflex TEB2 25mm x 16mm Mini Trunking External Bend White
 MTTEB3,1.31,InStock,Marshall Tufflex,Marshall Tufflex TEB3 38mm x 16mm Mini Trunking External Bend White
 MTTEB4,1.54,InStock,Marshall Tufflex,Marshall Tufflex TEB4 38mm x 25mm Mini Trunking External Bend White
-MTTEC3,1.31,InStock,Marshall Tufflex,Marshall Tufflex TEC3 38mm x 16mm Mini Trunking End Cap White
+MTTEC3,0.78,InStock,Marshall Tufflex,Marshall Tufflex TEC3 38mm x 16mm Mini Trunking End Cap White
 MTTEC4,1.54,InStock,Marshall Tufflex,Marshall Tufflex TEC4 38mm x 25mm Mini Trunking End Cap White
 MTTECS100,7.63,InStock,Marshall Tufflex,Marshall Tufflex TECS100WH 100X100mm Maxi Trunking End Cap White
 MTTECS10050,4.93,InStock,Marshall Tufflex,Marshall Tufflex TECS100/50WH 100X50mm Maxi Trunking End Cap White
@@ -889,7 +889,7 @@ PEVCURV-HP250M7,1660.50,InStock,Project EV,Project CÜRV CURV-HP250M7-G3 250ltr 
 PEVCURV-HP80M8,1089.56,InStock,Project EV,Project CÜRV CURV-HP80M8-G3 80ltr ASHP Hot Water Cylinder
 PIRAP7RED,22.51,InStock,Prysmian,Prysmian AP7RED FP200 Clip 2 x 1.5mm Red
 PIRAP7WHI,22.51,InStock,Prysmian,Prysmian AP7WHI FP200 Clip 2 x 1.5mm White
-QVCV/8IP/4DOME/2TB/W,546.00,InStock,Qvis,Qvis CV-8IP-4DOME-2TB-W 8 Channel 2TB NVR with 4x 4MP Full-Colour Turret White
+QVCV/8IP/4DOME/2TB/W,510.90,InStock,Qvis,Qvis CV-8IP-4DOME-2TB-W 8 Channel 2TB NVR with 4x 4MP Full-Colour Turret White
 QVDH-VDKB01-BB,112.32,InStock,Dahua,Dahua VDKB01-BB 4MP Wi-Fi Battery Video Doorbell with Wireless Chime
 QVDHI-ALARMKT-KEYPAD,293.63,InStock,Dahua,Dahua DHI-ALARMKIT-WITHKEYPADS-V2 AirShield Wireless Alarm Kit With Keypads V2
 QVDHI-ARD1233-W2,33.79,InStock,Dahua,Dahua DHI-ARD1233-W2(868) AirShield Wireless PIR Detector
@@ -1002,7 +1002,7 @@ WF25.0X160,3.50,InStock,Armeg,Armeg 25mm x 160mm Flat Wood Bit
 WIPES,17.69,InStock,Deligo,BDHW80 Multi Hand Wipes (110 in Pack)
 WIS10109900,5.54,InStock,Wiska,Wiska 10109900 85 x 49 x 51mm IP67 C/W Term Black
 WIS60401,5.70,InStock,Wiska,Wiska 10060401 85mm x 85mm x 51mm PVC Adaptable Box Grey IP66/67
-WIS60580,5.70,InStock,Wiska,Wiska 10060580 85mm x 85mm x 51mm PVC Adaptable Box Black IP66/67
+WIS60580,4.99,InStock,Wiska,Wiska 10060580 85mm x 85mm x 51mm PVC Adaptable Box Black IP66/67
 WIS60703,23.33,OutOfStock,Wiska,Wiska 10060703 140mm x 140mm x 82mm PVC Adaptable Box Grey IP66/67
 WIS61778,8.40,OutOfStock,Wiska,Wiska 10061778 110mm x 110mm PVC Adaptable Box Grey IP66/67
 WIS61779,8.24,InStock,Wiska,Wiska 10061779 110mm x 110mm PVC Adaptable Box Black IP66/IP67
@@ -1016,7 +1016,7 @@ WMD67010040,22.73,InStock,Pemsa,Pemsa 67010040 Conduit Gland Bracket Silver (10)
 WMD67010046,9.23,InStock,Pemsa,Pemsa 67010046 Central Hanging Plate M8/M10 Silver (20)
 WWB1/4HEX250,17.40,OutOfStock,Armeg,Armeg 230mm Quick Change Extension Rod
 WWBNP25,19.16,InStock,Armeg,Armeg 25mm x 165mm Woodbeaver Drill Bit Nail Proof Bi-Metal
-WYLDSF100M,87.28,InStock,Wylex,Wylex DSF100M Switch Fuse Isolator Unit 100A Metal Enclosure
+WYLDSF100M,82.04,InStock,Wylex,Wylex DSF100M Switch Fuse Isolator Unit 100A Metal Enclosure
 WYLEIU,13.68,InStock,Wylex,Wylex EIU Cable Gland Kit
 WYLEMB1W,1.02,InStock,Wylex,Wylex EMB1W Push Fit Metal Blank
 WYLNHXLB06,2.84,InStock,Wylex,Wylex NHXLB06 6A MCB Type B
@@ -1034,7 +1034,7 @@ WYLNHXS1B40,17.05,InStock,Wylex,Wylex NHXS1B40 40A 1P+N 1 Module B Curve 6kA 30m
 WYLNM1106L,38.98,InStock,Wylex,Wylex NM1106L 11 Way Consumer Unit Main Switch 100A
 WYLNM1406L,41.04,InStock,Wylex,Wylex NM1406L 14 Way Consumer Unit Main Switch 100A DP
 WYLNM806FLEX,42.70,OutOfStock,Wylex,Wylex NM806FLEX Wylex NM 8 Way 100A Main Switch 2 Pole Flexible Consumer Unit
-WYLNMT2SPD3W/1,46.81,InStock,Wylex,Wylex NMT2SPD3W/1 40kA 1 Module Single Pole and Neutral Type 2 Surge Protector SPD
+WYLNMT2SPD3W/1,39.91,InStock,Wylex,Wylex NMT2SPD3W/1 40kA 1 Module Single Pole and Neutral Type 2 Surge Protector SPD
 WYLNXSB06AFD,108.36,InStock,Wylex,Wylex NXSB06AFD 6A B Curve 30mA Type A AFDD RCBO 6kA
 WYLNXSB32AFD,108.36,InStock,Wylex,Wylex NXSB32AFD 32A B Curve 30mA Type A AFDD RCBO 6kA
 WYLNXSB40AFD,108.36,InStock,Wylex,Wylex NXSB40AFD 40A B Curve 30mA Type A AFDD RCBO 6kA
