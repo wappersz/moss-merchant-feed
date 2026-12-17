@@ -2549,7 +2549,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/click-10a-4-gang-2-way-light-switch-white-cma019</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/CLKCMA019.png</g:image_link>
 <g:price>4.06 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Click</g:brand>
 <g:mpn>CMA019</g:mpn>
@@ -4542,7 +4542,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/deta-s1422-2-module-data-plate-white</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/DETS1422.jpg</g:image_link>
 <g:price>0.66 GBP</g:price>
-<g:availability>out_of_stock</g:availability>
+<g:availability>in_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>Deta</g:brand>
 <g:gtin>5029163014223</g:gtin>
@@ -10868,7 +10868,7 @@
 <g:link>https://shop.mosselectrical.co.uk/products/fxalins125-10-125mm-x-10mtr-insulated-duct</g:link>
 <g:image_link>https://cdn.shopify.com/s/files/1/1098/5383/5609/files/NVAFXALINS125_10.webp</g:image_link>
 <g:price>57.47 GBP</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:condition>new</g:condition>
 <g:brand>National Ventilation</g:brand>
 <g:identifier_exists>no</g:identifier_exists>

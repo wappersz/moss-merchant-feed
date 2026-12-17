@@ -203,7 +203,7 @@ CLEAT9,0.16,InStock,Termination Technology,CC9 Cable Cleat No. 9
 CLKCMA011,0.97,InStock,Click,Click 10A 1 Gang 2 Way Light Switch White CMA011
 CLKCMA012,1.54,InStock,Click,Click 10A 2 Gang 2 Way Light Switch White CMA012
 CLKCMA013,1.98,InStock,Click,Click 10A 3 Gang 2 Way Light Switch White CMA013
-CLKCMA019,4.06,OutOfStock,Click,Click 10A 4 Gang 2 Way Light Switch White CMA019
+CLKCMA019,4.06,InStock,Click,Click 10A 4 Gang 2 Way Light Switch White CMA019
 CLKCMA020,3.05,InStock,Click,Click 10A Fan Isolator White CMA020
 CLKCMA025,1.97,InStock,Click,Click 10A 1 Gang Intermediate Light Switch White CMA025
 CLKCMA030,1.84,InStock,Click,Click 13A 1 Gang Unswitched Socket White CMA030
@@ -359,7 +359,7 @@ DETS1390,3.00,InStock,Deta,Deta S1390 20A DP Switch White
 DETS1391,4.07,InStock,Deta,Deta S1391 20A DP Switch with Neon White
 DETS1414,17.09,OutOfStock,Deta,Deta S1414 1 Gang Dimmer Switch 350w White
 DETS1419,9.02,InStock,Deta,Deta S1419 Fixing Screwcap (Pack of 100)
-DETS1422,0.66,OutOfStock,Deta,Deta S1422 2 Module Data Plate White
+DETS1422,0.66,InStock,Deta,Deta S1422 2 Module Data Plate White
 DETS1424,0.80,InStock,Deta,Deta S1424 4 Module Data Plate White
 DETS1425,5.60,InStock,Deta,Deta S1425 Brush Cable Outlet Module White
 DETS1429,0.89,InStock,Deta,Deta S1429 1 Module Data Plate White
@@ -864,7 +864,7 @@ NUAFAITH/WP,16.16,InStock,Nuaire,Nuaire Faith Wall Plate
 NUAPVC2447WH,15.85,InStock,Nuaire,Nuaire NUAPVC2447W 100mm High Rise Cowl White
 NVAFXAL/100,20.80,InStock,National Ventilation,100mm x 10m Aluminium Flexible Duct FXAL100/10
 NVAFXALINS/100,49.09,InStock,National Ventilation,FXALINS100/10 100mm x 10mtr Insulated Duct
-NVAFXALINS125/10,57.47,InStock,National Ventilation,FXALINS125/10 125mm x 10mtr Insulated Duct
+NVAFXALINS125/10,57.47,OutOfStock,National Ventilation,FXALINS125/10 125mm x 10mtr Insulated Duct
 NVAMONV200WH,34.97,InStock,National Ventilation,100mm High Rise Kit MONV200WH
 NVAMONV245W,9.52,InStock,National Ventilation,100mm White Cowled Wall Outlet MONV245W
 NVAUMD100TX,91.54,InStock,Monsoon,Monsoon UMD100TX Pro Inline Fan with Timer
