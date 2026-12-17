@@ -561,7 +561,7 @@ HYFLEX10,1.06,InStock,Deligo,SPU10 PU Gloves Black Size 10
 HYFLEX9,1.06,InStock,Deligo,SPU9 PU Gloves Black Size 9
 KOMCT10-10,3.57,InStock,Termination Technology,CT10-10 10mm Copper Lug 10mm Hole
 KOMCT10-8,2.50,InStock,Termination Technology,CT10-8 10mm Copper Lug 8mm Hole
-KOMCT16-6,3.29,OutOfStock,Termination Technology,CT16-6 16mm Copper Lug 6mm Hole
+KOMCT16-6,3.29,InStock,Termination Technology,CT16-6 16mm Copper Lug 6mm Hole
 KOMCT16-8,3.57,InStock,Termination Technology,CT16-8 16mm Copper Lug 8mm Hole
 KOMIR6-6.5,9.40,InStock,Termination Technology,IR6-6.5 Yellow Ring Lug Terminal 6.5mm Hole (PK100)
 KOMIR6-8.5,9.40,InStock,Termination Technology,IR6-8.5 Yellow Ring Lug Terminal 8.5mm Hole (PK100)
@@ -690,7 +690,7 @@ MKK2977,11.56,InStock,MK Electric,MK K2977ALM Metalclad Plus 13A DP 1 Gang Socke
 MKK330,6.54,InStock,MK Electric,MK K330 Logic Plus 13A DP Switched Fused Spur with Flex Outlet White
 MKK330GRA,9.10,InStock,MK Electric,MK K330GRA Logic Plus 13A DP Switched Fused Spur with Flex Outlet Graphite
 MKK337,6.77,OutOfStock,MK Electric,MK K337 Logic Plus 13A DP Unswitched Fused Spur with Flex Outlet White
-MKK3390,2.51,InStock,MK Electric,MK K3390ALM Metalclad Plus 1 Gang Blank Plate
+MKK3390,2.51,OutOfStock,MK Electric,MK K3390ALM Metalclad Plus 1 Gang Blank Plate
 MKK3491,2.17,InStock,MK Electric,MK K3491 Grid Plus 1 Gang Grid Front Plate Metalclad
 MKK3492,2.21,InStock,MK Electric,MK K3492 Grid Plus 2 Gang Grid Front Plate Metalclad
 MKK3493,3.83,InStock,MK Electric,MK K3493 Grid Plus 3 Gang Grid Front Plate Metalclad
@@ -835,7 +835,7 @@ MTTT44,2.81,InStock,Marshall Tufflex,Marshall Tufflex TT4-4WH Mini Trunking Tee 
 NIGEV40AXSP-4W,40.96,InStock,Niglon,Niglon EV40AXSP-4W 4 Way 40A 1P+N Bi RCBO+SPD B Curve
 NIGFMS100,24.89,InStock,Niglon,Niglon FMS100 80A Fused Main Switch
 NIGH-BWS131FS,11.38,OutOfStock,Niglon,Niglon H-BWS131FS Black Outdoor Fused Connection unit IP66
-NIGH-BWS131S,9.92,OutOfStock,Niglon,Niglon H-BWS131S Black Outdoor Single Switched Socket IP66
+NIGH-BWS131S,9.92,InStock,Niglon,Niglon H-BWS131S Black Outdoor Single Switched Socket IP66
 NIGH-BWS132S,11.34,InStock,Niglon,Niglon H-BWS132S Black Outdoor Double Switched Socket IP66
 NIGH-BWS201,7.27,InStock,Niglon,Niglon H-BWS201 Black Outdoor Single 1 Gang 2 Way Switch IP66 20AX
 NIGNSA2/240,25.44,InStock,Niglon,Niglon NSA2-240 Single Phase Type 2 Surge Protection Kit
@@ -915,7 +915,7 @@ SCH2420115,1.33,InStock,Unicrimp,Unicrimp 1933YG 19mm x 33m PVC Insulation Tape 
 SCH2420116,1.33,InStock,Unicrimp,Unicrimp 1933BR 19mm x 33m PVC Insulation Tape Brown
 SCH2420118,1.33,InStock,Unicrimp,Unicrimp 1933GY 19mm x 33m PVC Insulation Tape Grey
 SSH020,20.69,InStock,Armeg,Armeg SSH020 20mm Sheet Steel Holesaw
-SSH025,21.46,OutOfStock,Armeg,Armeg SSH025 25mm Sheet Steel Holesaw
+SSH025,21.46,InStock,Armeg,Armeg SSH025 25mm Sheet Steel Holesaw
 SSH032,23.77,InStock,Armeg,Armeg SSH032 32mm Sheet Steel Holesaw
 SSH3PCSET,59.51,InStock,Armeg,Armeg SSH3PCSET 3 Piece Sheet Steel Holesaw Set
 SWAFCP20-PK10,6.88,InStock,Termination Technology,FCP20-PK10 20mm Polypropylene Contractors Pack (10m Reel)
