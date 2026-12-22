@@ -399,8 +399,8 @@ EXDMN1604,2.48,OutOfStock,Duracell,Duracell Procell 9v Battery
 EXDMN2400,6.50,InStock,Duracell,Duracell Procell AAA Batteries (Pack of 10)
 FKISS4,19.25,InStock,Deligo,Deligo FKISS Photocell Kit
 FLXFP3W,3.61,InStock,Flex7,Flex 7 FP3/W 3 Pin White Plug 16A 230V
-FLXFP4B,4.22,InStock,Flex7,Flex 7 FP4/B 4 Pin Black Plug 16A 230V
-FLXFP4R,4.22,InStock,Flex7,Flex 7 FP4/R 4 Pin Red Plug 16A 230V
+FLXFP4B,4.22,OutOfStock,Flex7,Flex 7 FP4/B 4 Pin Black Plug 16A 230V
+FLXFP4R,4.22,OutOfStock,Flex7,Flex 7 FP4/R 4 Pin Red Plug 16A 230V
 FLXFP7B,9.29,InStock,Flex7,Flex 7 FP7/B 7 Pin Black Plug 16A 230V
 FLXFP7R,9.29,InStock,Flex7,Flex 7 FP7/R 7 Pin Red Plug 16A 230V
 FLXFP7W,9.29,InStock,Flex7,Flex 7 FP7/W 7 Pin White Plug 16A 230V
@@ -659,12 +659,12 @@ MG1776111,17.63,InStock,Unicrimp,Unicrimp QTT3 Trade Tub Metal Self Drive Plugs 
 MG1776112,11.48,InStock,Unicrimp,Unicrimp QTT4 1mm & 2.5mm T&E Cable Clips (Tub of 800)
 MK5906S,2.57,InStock,MK Electric,MK 5906S MCB 6A SP Type B
 MK5916S,2.57,InStock,MK Electric,MK 5916S MCB 16A SP Type B
-MK9000,6.83,OutOfStock,MK Electric,MK K9000YEL Plug 2P+E 16A 110v
+MK9000,6.83,InStock,MK Electric,MK K9000YEL Plug 2P+E 16A 110v
 MK9001,6.83,InStock,MK Electric,MK K9001BLU Plug 2P+E 16A 240v
 MK9015,14.30,InStock,MK Electric,MK K9015RED Plug 3P+N+E 16A 415v
 MK9033,16.19,InStock,MK Electric,MK K9033BLU Plug 2P+E 32A 240v
 MK9045,18.61,InStock,MK Electric,MK K9045RED Plug 3P+N+E 32A 415v
-MK9100,9.55,OutOfStock,MK Electric,MK K9100YEL Connector 2P+E 16A 110v
+MK9100,9.55,InStock,MK Electric,MK K9100YEL Connector 2P+E 16A 110v
 MK9101,10.44,InStock,MK Electric,MK K9101BLU Connector 2P+E 16A 240v
 MK9201,12.10,InStock,MK Electric,MK K9201BLU Socket 2P+E Angled 16A 240v
 MK9233,19.19,InStock,MK Electric,MK K9233BLU Socket 2P+E Angled 32A 240v
@@ -823,7 +823,7 @@ MTTFB2,1.31,InStock,Marshall Tufflex,Marshall Tufflex TFB2 25mm x16mm Mini Trunk
 MTTFB3,1.31,InStock,Marshall Tufflex,Marshall Tufflex TFB3 38mm x 16mm Mini Trunking Flat Bend White
 MTTFB4,1.54,InStock,Marshall Tufflex,Marshall Tufflex TFB4 38mm x 25mm Mini Trunking Flat Bend White (Sold in 1's)
 MTTIAS50C,6.10,InStock,Marshall Tufflex,Marshall Tufflex TIAS50C 50X50mm Maxi Trunking Internal Angle White
-MTTIB2,1.31,OutOfStock,Marshall Tufflex,Marshall Tufflex TIB2 25mm x 16mm Mini Trunking Internal Bend White
+MTTIB2,1.31,InStock,Marshall Tufflex,Marshall Tufflex TIB2 25mm x 16mm Mini Trunking Internal Bend White
 MTTIB3,1.31,InStock,Marshall Tufflex,Marshall Tufflex TIB3 38mm x 16mm Mini Trunking Internal Bend White
 MTTIB4,0.92,InStock,Marshall Tufflex,Marshall Tufflex TIB4 38mm x 25mm Mini Trunking Internal Bend White
 MTTOAS50C,6.10,InStock,Marshall Tufflex,Marshall Tufflex TOAS50C 50X50mm Maxi Trunking External Angle White
