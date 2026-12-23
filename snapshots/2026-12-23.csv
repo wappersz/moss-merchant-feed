@@ -38,7 +38,7 @@ ABBS201MD50,12.47,InStock,ABB,ABB S201M-D50 SP MCB D50A 10KA
 ABBS201MD63,12.47,InStock,ABB,ABB S201M-D63 SP MCB D63A 10KA
 ABBS203MB50,47.89,InStock,ABB,ABB S203M-B50 TP MCB B50A 10KA
 ABBS203MC40,45.60,InStock,ABB,ABB S203M-C40 TP MCB C40A 10KA
-ADPS20/10,46.70,InStock,Adaptaflex,Adaptaflex S20/10 20mm Steel Flexible Conduit Bare (10mtr) Reel
+ADPS20/10,46.70,OutOfStock,Adaptaflex,Adaptaflex S20/10 20mm Steel Flexible Conduit Bare (10mtr) Reel
 ADPSP20/BL/10,56.20,InStock,Adaptaflex,Adaptaflex SP20/BL/10 20mm Black PVC Coated Metal Flexible Conduit (10mtr)
 ADPSP20/BL/25,130.75,InStock,Adaptaflex,Adaptaflex SP20/BL/25 20mm Black PVC Coated Metal Flexible Conduit (25mtr)
 ADPSP20M20A,47.90,InStock,Adaptaflex,Adaptaflex SP20/M20/A 20mm Connector Gland M20 (Pack of 10)
@@ -328,14 +328,14 @@ DETS1201,0.71,InStock,Deta,Deta S1201 2 Gang Blank Plate White
 DETS1202,0.58,InStock,Deta,Deta S1202 10A 1 Gang 1 Way Light Switch White
 DETS1203,0.73,InStock,Deta,Deta S1203 10A 1 Gang 2 Way Light Switch White
 DETS1204,1.37,InStock,Deta,Deta S1204 10A 2 Gang 2 Way Light Switch White
-DETS1205,1.99,InStock,Deta,Deta S1205 10A 3 Gang 2 Way Light Switch White
+DETS1205,1.99,OutOfStock,Deta,Deta S1205 10A 3 Gang 2 Way Light Switch White
 DETS1206,1.22,InStock,Deta,Deta S1206 13A 1 Gang Unswitched Socket White
 DETS1207SDP,1.79,InStock,Deta,Deta S1207SDP 13A 1 Gang DP Switched Socket White
 DETS1209S,2.21,InStock,Deta,Deta S1209S 13A 2 Gang SP Switched Socket White
 DETS1209SDP,2.36,InStock,Deta,Deta S1209SDP 13A 2 Gang DP Switched Socket White
 DETS1215,2.59,InStock,Deta,Deta S1215 25A Flex Outlet Plate White
 DETS1217,3.24,InStock,Deta,Deta S1217 45A Cooker Outlet White
-DETS1244,5.62,InStock,Deta,Deta S1244 10A 4 Gang 2 Way Light Switch White
+DETS1244,5.62,OutOfStock,Deta,Deta S1244 10A 4 Gang 2 Way Light Switch White
 DETS1246,2.93,InStock,Deta,Deta S1246 10A 1 Gang Intermediate Switch White
 DETS1247,2.78,InStock,Deta,Deta S1247 10A Triple Pole Isolator White
 DETS1264,1.92,InStock,Deta,Deta S1264 Coax Outlet 1 Gang White
@@ -412,7 +412,7 @@ FLXFTS04R,4.42,InStock,Flex7,Flex 7 FTS04/R 4 Pole Red Socket Outlet 2x4.0mm
 FLXFTS04W,4.42,InStock,Flex7,Flex 7 FTS04/W 4 Pole White Socket Outlet 2x4.0mm
 FLXFTS07R,10.86,InStock,Flex7,Flex 7 FTS07/R 7 Pole Red Socket Outlet 2x4.0mm
 FLXFTS07W,6.52,InStock,Flex7,Flex 7 FTS07/W 7 Pole White Socket Outlet 2x4.0mm
-FURPT205,18.84,OutOfStock,Furse,Furse PT205 Lightweight Earth Inspection Pit with Grey Polymer Lid L:300mmxW:300mmxD:158mm Weight 1.8KG
+FURPT205,18.84,InStock,Furse,Furse PT205 Lightweight Earth Inspection Pit with Grey Polymer Lid L:300mmxW:300mmxD:158mm Weight 1.8KG
 GBT80C,23.83,InStock,Greenbrook,Greenbrook GBT80C Din Rail Digital Timer 7 Day
 GKN8X.75CS,2.64,InStock,Deligo,Deligo 8 x 3/4in Pozi Countersunk Twinthread Woodscrews BZP (Box of 200)
 GKN8X1.25CS,3.53,InStock,Deligo,Deligo 8 x 1 1/4in Pozi Countersunk Woodscrews BZP (Box of 200)
@@ -434,7 +434,7 @@ GRECV2.1HT,74.39,InStock,Greenwood,Greenwood CV2.1HT Unity dMEV Extractor Fan 10
 GRELBAR/GL4224LU,42.56,InStock,Green Lighting,Green Lighting GL4224LU SS P-LUX Half Lantern
 GRELBAR/GL4612LU,47.65,InStock,Green Lighting,Green Lighting GL4612LU SS P-LUX Contemp Lantern
 GW40101,19.18,InStock,Gewiss,Gewiss GW40101 Surface Mounted IP65 Enclosure 143x210x100mm
-GW44204,2.27,InStock,Gewiss,Gewiss GW44204 100mm x 100mm x 50mm IP56 Enclosure
+GW44204,2.17,InStock,Gewiss,Gewiss GW44204 100mm x 100mm x 50mm IP56 Enclosure
 GW44206,3.49,InStock,Gewiss,Gewiss GW44206 150mm x 110mm x 70mm IP56 Enclosure
 GW44207,6.58,InStock,Gewiss,Gewiss GW44207 190mm x 140mm x 70mm IP56 Enclosure
 GW44208,10.64,InStock,Gewiss,Gewiss GW44208 240mm x 190mm x 90mm IP56 Enclosure
@@ -687,7 +687,7 @@ MKK2766,29.06,OutOfStock,MK Electric,MK K2766 Logic Plus 13A 2 Gang Switched Soc
 MKK2766GRA,29.06,InStock,MK Electric,MK K2766GRA Logic Plus 13A 2 Gang Switched Socket with Type A & C USB Outlet Graphite
 MKK2946,18.24,InStock,MK Electric,MK K2946ALM Metalclad Plus 13A DP 2 Gang Socket
 MKK2977,11.56,InStock,MK Electric,MK K2977ALM Metalclad Plus 13A DP 1 Gang Socket
-MKK330,6.54,InStock,MK Electric,MK K330 Logic Plus 13A DP Switched Fused Spur with Flex Outlet White
+MKK330,5.77,InStock,MK Electric,MK K330 Logic Plus 13A DP Switched Fused Spur with Flex Outlet White
 MKK330GRA,9.10,InStock,MK Electric,MK K330GRA Logic Plus 13A DP Switched Fused Spur with Flex Outlet Graphite
 MKK337,6.77,OutOfStock,MK Electric,MK K337 Logic Plus 13A DP Unswitched Fused Spur with Flex Outlet White
 MKK3390,2.51,OutOfStock,MK Electric,MK K3390ALM Metalclad Plus 1 Gang Blank Plate
@@ -927,7 +927,7 @@ TBYEC16,3.66,InStock,Deligo,"TBYEC16 Green Label Earth Clamp 12-32mm, Corrosive 
 TBYGP11,6.65,InStock,Deligo,TBYGP11 20mm Blind Grommets Black (Pack of 100)
 TBYGP12,11.45,InStock,Deligo,TBYGP12 25mm Blind Grommets Black (Pack of 100)
 TBYGP3,8.16,InStock,Deligo,TBYGP3 25mm Open Grommets Black (Pack of 100)
-TIMEASZKN,43.36,InStock,Timeguard,Timeguard EASZKN Emergency Assist Alarm Kit Single Zone
+TIMEASZKN,42.31,InStock,Timeguard,Timeguard EASZKN Emergency Assist Alarm Kit Single Zone
 TIMSLFM360N,17.11,InStock,Timeguard,Timeguard SLFM360N PIR Presence Detector Flush Mount
 TIMSLW360,20.75,InStock,Timeguard,Timeguard SLW360N PIR Presence Detector Surface Mount
 UNIOB1SCS290C,9.08,InStock,Unicrimp,Unicrimp OB1SCS290C Sealant & Adhesive - Clear 290ml
@@ -954,7 +954,7 @@ VEN370328,6.01,InStock,Vent-Axia,Vent Axia 370328 RD104TC 100mm Fixed Louvre Gri
 VEN370329,6.01,InStock,Vent-Axia,Vent Axia 370329 RD104BR 100mm Fixed Louvre Grille Brown
 VEN370330,6.01,InStock,Vent-Axia,Vent Axia 370330 RD104WH 100mm Fixed Louvre Grille White
 VEN372004,3.50,InStock,Vent-Axia,Vent Axia 372004 Round Solid 90Deg Bend 100mm
-VEN372006BDW,1.45,InStock,Vent-Axia,Vent Axia 372006 Circular Connector 100mm
+VEN372006BDW,1.45,OutOfStock,Vent-Axia,Vent Axia 372006 Circular Connector 100mm
 VEN403569,7.27,InStock,Vent-Axia,Vent Axia 403569 125mm Fixed Louvre Grille Terracotta
 VEN403570,7.27,InStock,Vent-Axia,Vent Axia 403570 125mm Fixed Louvre Grille Beige
 VEN407927,30.94,InStock,Vent-Axia,Vent-Axia 407927 Window Kit for 100mm Response and Revive Fans
@@ -968,7 +968,7 @@ VEN416473,47.54,InStock,Vent-Axia,"Vent Axia 416473/ VASF100TF 100mm 4"" Silent 
 VEN416474,82.31,InStock,Vent-Axia,"Vent Axia 416474/ VASF100HTF 100mm 4"" Silent Fan with Humidistat and Timer Fixed Grille"
 VEN416841,68.24,InStock,Vent-Axia,Vent Axia 416841 100mm Lo-Carbon PureAir Cleanse 100 HT 100mm
 VEN427360BDW,7.69,InStock,Vent-Axia,Vent Axia 427360 Round Solid 90Deg Bend 125mm
-VEN428633BDW,2.60,InStock,Vent-Axia,Vent Axia 428633 Circular Connector 125mm
+VEN428633BDW,2.60,OutOfStock,Vent-Axia,Vent Axia 428633 Circular Connector 125mm
 VEN436532,20.96,InStock,Vent-Axia,Vent Axia 436532 Basic Slim Line Range Timer 100mm Fan
 VEN436533,34.32,OutOfStock,Vent-Axia,Vent Axia 436533 Basics Slim Line Range Standard 150mm Fan
 VEN436649,7.27,OutOfStock,Vent-Axia,Vent Axia 436649 125mm Fixed Louvre Grille Brown
@@ -1015,7 +1015,7 @@ WMD62016022,12.94,InStock,Pemsa,Pemsa 62016022 Base Support 60 Silver (10)
 WMD64010061,36.70,InStock,Pemsa,Pemsa 64010061 Reinforced Joint Clamp Silver (50)
 WMD67010040,22.73,InStock,Pemsa,Pemsa 67010040 Conduit Gland Bracket Silver (10)
 WMD67010046,9.23,InStock,Pemsa,Pemsa 67010046 Central Hanging Plate M8/M10 Silver (20)
-WWB1/4HEX250,17.40,OutOfStock,Armeg,Armeg 230mm Quick Change Extension Rod
+WWB1/4HEX250,17.40,InStock,Armeg,Armeg 230mm Quick Change Extension Rod
 WWBNP25,19.16,InStock,Armeg,Armeg 25mm x 165mm Woodbeaver Drill Bit Nail Proof Bi-Metal
 WYLDSF100M,82.04,InStock,Wylex,Wylex DSF100M Switch Fuse Isolator Unit 100A Metal Enclosure
 WYLEIU,13.68,InStock,Wylex,Wylex EIU Cable Gland Kit
